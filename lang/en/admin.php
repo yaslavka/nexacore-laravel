@@ -134,6 +134,8 @@ return [
         'email' => 'Email',
         'company' => 'Company',
         'message' => 'Message',
+        'service_zip' => 'Data archive (ZIP)',
+        'service_zip_helper' => 'Sent to the customer as an attachment together with the payment receipt e-mail after a successful payment. Up to 20 MB.',
         'status' => 'Status',
         'payment' => 'Payment',
         'payment_status' => 'Payment status',

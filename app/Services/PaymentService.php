@@ -4,6 +4,7 @@ namespace App\Services;
 
 use App\Models\AuditEvent;
 use App\Models\Customer;
+use App\Models\Order;
 use App\Models\Payment;
 use App\Models\PaymentMerchant;
 use App\Models\PaymentProvider;
@@ -22,12 +23,10 @@ use Illuminate\Support\Str;
  */
 class PaymentService
 {
-    public function __construct(private PaymentModuleManager $modules)
-    {
-    }
+    public function __construct(private PaymentModuleManager $modules) {}
 
     /* ------------------------------------------------------------------ */
-    /*  Merchant resolution — merchants are bound to site themes           */
+    /*  Merchant resolution — merchants are bound to site themes */
     /* ------------------------------------------------------------------ */
 
     /**
@@ -54,7 +53,7 @@ class PaymentService
     }
 
     /* ------------------------------------------------------------------ */
-    /*  Web checkout flow (standard behaviour)                             */
+    /*  Web checkout flow (standard behaviour) */
     /* ------------------------------------------------------------------ */
 
     /**
@@ -144,7 +143,7 @@ class PaymentService
     }
 
     /* ------------------------------------------------------------------ */
-    /*  Status synchronization (callback + polling)                        */
+    /*  Status synchronization (callback + polling) */
     /* ------------------------------------------------------------------ */
 
     /**
@@ -205,10 +204,35 @@ class PaymentService
         }
 
         AuditEvent::record('payment.status.'.$normalized, $payment->id, 'system');
+
+        // First transition into the paid state: deliver the PDF receipt.
+        if ($local === 'paid') {
+            $this->sendReceipt($payment);
+        }
+    }
+
+    /**
+     * Email the PDF receipt to the customer after a successful payment.
+     * Sent synchronously (no queue dependency) and never fails the
+     * payment flow itself — delivery problems are reported, not thrown.
+     */
+    private function sendReceipt(Payment $payment): void
+    {
+        if (! config('payments.receipt.enabled', true)) {
+            return;
+        }
+
+        try {
+            app(ReceiptService::class)->send($payment);
+
+            AuditEvent::record('payment.receipt_sent', $payment->id, 'system');
+        } catch (\Throwable $e) {
+            report($e);
+        }
     }
 
     /* ------------------------------------------------------------------ */
-    /*  API charge flow — creates the customer automatically               */
+    /*  API charge flow — creates the customer automatically */
     /* ------------------------------------------------------------------ */
 
     /**
@@ -238,21 +262,21 @@ class PaymentService
         [$customer, $customerCreated, $plainPassword] = $this->ensureCustomer($input);
 
         $payment = DB::transaction(function () use ($input, $customer, $merchant, $themeSlug) {
-            $order = \App\Models\Order::query()->create([
-                    'id' => (string) Str::uuid(),
-                    'reference' => sprintf('API-%s', strtoupper(bin2hex(random_bytes(4)))),
-                    'service_id' => 'api',
-                    'service_title' => mb_substr((string) ($input['product'] ?? 'API payment'), 0, 200),
-                    'package_name' => null,
-                    'name' => $customer->name ?: $customer->email,
-                    'email' => $customer->email,
-                    'company' => null,
-                    'message' => 'Created via payment API ('.$merchant->provider->name.', theme '.$themeSlug.')',
-                    'consent' => true,
-                    'consent_at' => now(),
-                    'status' => 'new',
-                    'payment_status' => 'pending',
-                ]);
+            $order = Order::query()->create([
+                'id' => (string) Str::uuid(),
+                'reference' => sprintf('API-%s', strtoupper(bin2hex(random_bytes(4)))),
+                'service_id' => 'api',
+                'service_title' => mb_substr((string) ($input['product'] ?? 'API payment'), 0, 200),
+                'package_name' => null,
+                'name' => $customer->name ?: $customer->email,
+                'email' => $customer->email,
+                'company' => null,
+                'message' => 'Created via payment API ('.$merchant->provider->name.', theme '.$themeSlug.')',
+                'consent' => true,
+                'consent_at' => now(),
+                'status' => 'new',
+                'payment_status' => 'pending',
+            ]);
 
             $lifetime = max(1, (int) ($merchant->lifetime_minutes ?: 60));
 

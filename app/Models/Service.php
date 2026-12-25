@@ -7,12 +7,14 @@ use Illuminate\Database\Eloquent\Model;
 class Service extends Model
 {
     protected $primaryKey = 'id';
+
     public $incrementing = false;
+
     protected $keyType = 'string';
 
     protected $fillable = [
         'id', 'category_id', 'sort_order', 'title', 'description', 'duration', 'period',
-        'price', 'price_label', 'packages', 'deliverables', 'ru', 'ky',
+        'price', 'price_label', 'packages', 'deliverables', 'zip_path', 'zip_name', 'ru', 'ky',
     ];
 
     protected $casts = [

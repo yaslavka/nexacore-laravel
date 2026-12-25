@@ -4,6 +4,7 @@ namespace App\Filament\Resources;
 
 use App\Filament\Resources\ServiceResource\Pages;
 use App\Models\Service;
+use Filament\Forms\Components\FileUpload;
 use Filament\Forms\Components\Grid;
 use Filament\Forms\Components\Repeater;
 use Filament\Forms\Components\Tabs;
@@ -12,15 +13,14 @@ use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\TextInput;
 use Filament\Forms\Form;
 use Filament\Resources\Resource;
-use Filament\Tables\Columns\Layout\Split;
-use Filament\Tables\Columns\Layout\Stack;
-use Filament\Tables\Columns\TextColumn;
 use Filament\Support\Enums\Alignment;
 use Filament\Support\Enums\FontWeight;
-
 use Filament\Tables\Actions\Action;
 use Filament\Tables\Actions\ActionGroup;
 use Filament\Tables\Actions\EditAction;
+use Filament\Tables\Columns\Layout\Split;
+use Filament\Tables\Columns\Layout\Stack;
+use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Table;
 
 class ServiceResource extends Resource
@@ -105,15 +105,26 @@ class ServiceResource extends Resource
                             Textarea::make('ru.description')->maxLength(3000)->columnSpanFull()->label(__('admin.tabs.desc_ru')),
                             TextInput::make('ru.duration')->maxLength(200)->label(__('admin.tabs.duration_ru')),
                         ])
-                        ->badge(fn ($record): string => !empty($record?->ru['title']) ? __('admin.tabs.translated') : __('admin.tabs.empty')),
+                        ->badge(fn ($record): string => ! empty($record?->ru['title']) ? __('admin.tabs.translated') : __('admin.tabs.empty')),
                     Tabs\Tab::make(__('admin.tabs.kyrgyz'))
                         ->schema([
                             TextInput::make('ky.title')->maxLength(200)->label(__('admin.tabs.title_ky')),
                             Textarea::make('ky.description')->maxLength(3000)->columnSpanFull()->label(__('admin.tabs.desc_ky')),
                             TextInput::make('ky.duration')->maxLength(200)->label(__('admin.tabs.duration_ky')),
                         ])
-                        ->badge(fn ($record): string => !empty($record?->ky['title']) ? __('admin.tabs.translated') : __('admin.tabs.empty')),
+                        ->badge(fn ($record): string => ! empty($record?->ky['title']) ? __('admin.tabs.translated') : __('admin.tabs.empty')),
                 ])->columnSpanFull(),
+                FileUpload::make('zip_path')
+                    ->label(__('admin.fields.service_zip'))
+                    ->helperText(__('admin.fields.service_zip_helper'))
+                    ->disk('local')
+                    ->directory('service-archives')
+                    ->acceptedFileTypes(['application/zip', 'application/x-zip-compressed'])
+                    ->rules(['extensions:zip'])
+                    ->maxSize(20480)
+                    ->downloadable()
+                    ->storeFileNamesIn('zip_name')
+                    ->columnSpanFull(),
             ]);
     }
 
@@ -131,13 +142,17 @@ class ServiceResource extends Resource
                     // Translation badges live in one row under the title.
                     Split::make([
                         TextColumn::make('ru')
-                            ->getStateUsing(fn ($record): string => !empty($record->ru['title']) ? '✓ ru' : '— ru')
+                            ->getStateUsing(fn ($record): string => ! empty($record->ru['title']) ? '✓ ru' : '— ru')
                             ->badge()
-                            ->color(fn ($record): string => !empty($record->ru['title']) ? 'success' : 'gray'),
+                            ->color(fn ($record): string => ! empty($record->ru['title']) ? 'success' : 'gray'),
                         TextColumn::make('ky')
-                            ->getStateUsing(fn ($record): string => !empty($record->ky['title']) ? '✓ ky' : '— ky')
+                            ->getStateUsing(fn ($record): string => ! empty($record->ky['title']) ? '✓ ky' : '— ky')
                             ->badge()
-                            ->color(fn ($record): string => !empty($record->ky['title']) ? 'success' : 'gray'),
+                            ->color(fn ($record): string => ! empty($record->ky['title']) ? 'success' : 'gray'),
+                        TextColumn::make('zip_path')
+                            ->getStateUsing(fn ($record): string => $record->zip_path ? '✓ zip' : '— zip')
+                            ->badge()
+                            ->color(fn ($record): string => $record->zip_path ? 'success' : 'gray'),
                     ]),
                     TextColumn::make('id')->label(__('admin.fields.id'))->limit(12),
                     TextColumn::make('category_id')->label(__('admin.fields.category')),

@@ -54,6 +54,8 @@
             @csrf
             <label for="card">Card number (any 16 digits)</label>
             <input id="card" name="card" inputmode="numeric" maxlength="16" placeholder="4242 4242 4242 4242" required>
+            <label for="card_holder">Card holder name</label>
+            <input id="card_holder" name="card_holder" maxlength="120" placeholder="IVAN IVANOV" required>
             <div class="row">
                 <div>
                     <label for="expiry">Expiry (MM/YY)</label>

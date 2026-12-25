@@ -35,9 +35,19 @@ class DemoGatewayPageController extends Controller
 
         $request->validate([
             'card' => ['required', 'digits:16'],
+            'card_holder' => ['required', 'string', 'max:120'],
             'expiry' => ['required', 'regex:/^\d{2}\/\d{2}$/'],
             'cvv' => ['required', 'digits:3'],
         ]);
+
+        // Simulate the PSP reporting the card details back with the status:
+        // the receipt reads the card holder from the payment payload.
+        $card = (string) $request->input('card');
+        $payment->payload = array_merge($payment->payload ?? [], [
+            'card_holder' => mb_strtoupper(trim((string) $request->input('card_holder'))),
+            'card_number' => substr($card, 0, 6).'xxxxxx'.substr($card, -4),
+        ]);
+        $payment->save();
 
         if ($payment->status !== Payment::STATUS_PAID) {
             $payments->applyStatus($payment, 'paid');

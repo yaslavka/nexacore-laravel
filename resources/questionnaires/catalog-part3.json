@@ -1,0 +1,841 @@
+{
+    "_comment": "Service configuration questionnaires, part 3: ENGINEERING, MARKETING, EDUCATION, BOOKING, LICENSING.",
+
+    "services": {
+
+        "8-1": {"sections": [
+            {"title": "Production profile", "questions": [
+                "What does the production make (products, lines, capacity)?",
+                "Describe shifts, staffing and current planning method (spreadsheets, ERP, verbally).",
+                "What is the planning horizon needed (week, month, quarter)?"
+            ]},
+            {"title": "Demand & resources", "questions": [
+                "Is there a demand forecast or order pipeline? In which format?",
+                "What lead times and stock policies apply (make-to-order / make-to-stock)?",
+                "Which constraints are known (equipment capacity, staff, materials supply)?"
+            ]},
+            {"title": "Data & integration", "questions": [
+                "What data can be provided (order book, output stats, downtime logs)? Format and period.",
+                "Which systems hold production data (ERP, MES, spreadsheets)?",
+                "Who confirms the plan on your side?"
+            ]},
+            {"title": "Deliverable", "questions": [
+                "What deliverable do you expect (planning template, schedule, recommendations on organization)?",
+                "Should the plan be repeatable (weekly cycle) or one-off?",
+                "Which metrics will show improvement (plan adherence, downtime)?"
+            ]}
+        ]},
+
+        "8-2": {"sections": [
+            {"title": "Object of analysis", "questions": [
+                "Which production unit or process is analyzed (line, workshop, operation)?",
+                "What performance data exists (output, downtime, scrap, energy)? For which period and in which format?",
+                "What are the known benchmarks or norm values for comparison?"
+            ]},
+            {"title": "Losses & staffing", "questions": [
+                "Where are losses suspected (idle time, defects, overprocessing)?",
+                "How are shifts and staffing organized?",
+                "Which equipment is involved, and how old is it?"
+            ]},
+            {"title": "Questions & constraints", "questions": [
+                "Which questions must the analysis answer (where capacity is lost, is efficiency normal for the industry)?",
+                "What constraints apply to recommendations (no major capex, no staff cuts)?",
+                "What improvement targets are realistic (output +X%, downtime -Y%)?"
+            ]},
+            {"title": "Deliverable", "questions": [
+                "What deliverable do you expect (efficiency report, loss map, recommendations list)?",
+                "Who provides clarifications about the process during the work?",
+                "How will results be verified on your side?"
+            ]}
+        ]},
+
+        "8-3": {"sections": [
+            {"title": "Object & goals", "questions": [
+                "Which production/asset is considered for modernization (age, current specs)?",
+                "What are the modernization goals (capacity, quality, energy savings, automation)?",
+                "What budget envelope is available?"
+            ]},
+            {"title": "Options & constraints", "questions": [
+                "Which options have you already considered (vendors, technologies)?",
+                "What constraints apply (space, downtime windows, regulation, staff skills)?",
+                "Are there references you want to follow (other plants with similar upgrades)?"
+            ]},
+            {"title": "Economics", "questions": [
+                "What performance data exists for the base case (output, costs, energy)?",
+                "What ROI/payback expectations apply?",
+                "Are grants or subsidies considered?"
+            ]},
+            {"title": "Deliverable", "questions": [
+                "What deliverable do you expect (options comparison, recommendation, implementation roadmap)?",
+                "Who provides missing technical data?",
+                "When must the decision be made?"
+            ]}
+        ]},
+
+        "8-4": {"sections": [
+            {"title": "Equipment & scope", "questions": [
+                "List the equipment/systems requiring maintenance (type, count, age).",
+                "What maintenance is in scope (scheduled, preventive, emergency response)?",
+                "Which regulations/standards must be complied with (safety, certification)?"
+            ]},
+            {"title": "History & spare parts", "questions": [
+                "Is maintenance history available (logs, failures)? Provide samples.",
+                "How are spare parts supplied (stocked, ordered per case)?",
+                "What are the most frequent failure types today?"
+            ]},
+            {"title": "Staff & tools", "questions": [
+                "Who performs maintenance now (in-house staff, contractors)?",
+                "Is a maintenance system/CMMS in use, or paper logs?",
+                "Which documentation exists (manuals, schematics)?"
+            ]},
+            {"title": "Deliverable", "questions": [
+                "What deliverable do you expect (maintenance schedule, instructions, checklists, tender preparation)?",
+                "What downtime constraints apply during maintenance (windows, seasons)?",
+                "Which metrics matter (failure rate, MTTR, compliance)?"
+            ]}
+        ]},
+
+        "8-5": {"sections": [
+            {"title": "Process description", "questions": [
+                "Describe the production operation to optimize (steps, cycle time, participants).",
+                "What input/output volumes does it have per day?",
+                "Which equipment and labor are involved in each step?"
+            ]},
+            {"title": "Waste & quality", "questions": [
+                "What waste/scrap rates exist, and where do they occur?",
+                "What quality issues are known (defects, rework)?",
+                "What measurement data exists (logs, sensors, manual records)?"
+            ]},
+            {"title": "Constraints & KPIs", "questions": [
+                "What must not be changed (quality standards, safety, layout)?",
+                "Which KPIs should improve (cycle time, yield, cost per unit)?",
+                "What implementation capacity do you have (who makes changes)?"
+            ]},
+            {"title": "Deliverable", "questions": [
+                "What deliverable do you expect (improvement proposals, target process design, pilot plan)?",
+                "Should we support implementation, or deliver proposals only?",
+                "How will improvements be verified (measurements before/after)?"
+            ]}
+        ]},
+
+        "8-6": {"sections": [
+            {"title": "Data sources", "questions": [
+                "Which technical data sources exist (sensors, MES, quality logs, maintenance records)?",
+                "What volume and formats of data are available, and for which period?",
+                "Are there data quality issues (gaps, manual entry errors)?"
+            ]},
+            {"title": "Decisions to support", "questions": [
+                "Which engineering decisions should the analytics support (mode optimization, defect reduction, maintenance timing)?",
+                "What are the current methods of analysis (manual, spreadsheets)?",
+                "Which factors do engineers consider most influential?"
+            ]},
+            {"title": "Tools & output", "questions": [
+                "Which tools are acceptable (Excel, BI dashboards, scripts)?",
+                "Should results be refreshed (monthly) or one-off?",
+                "Who consumes the results (engineers, management)?"
+            ]},
+            {"title": "Deliverable", "questions": [
+                "What deliverable do you expect (analysis report, dashboard, calculation model)?",
+                "What accuracy/validation requirements apply (cross-check with measurements)?",
+                "When are results needed (for which decision)?"
+            ]}
+        ]},
+
+        "8-7": {"sections": [
+            {"title": "Systems in scope", "questions": [
+                "Which engineering systems must be managed (power supply, HVAC, water, networks, production automation)?",
+                "What inventory and documentation exist (schemes, passports)? Provide them.",
+                "How many locations/buildings are covered?"
+            ]},
+            {"title": "Monitoring & incidents", "questions": [
+                "Is monitoring available (SCADA, sensors, manual walkthroughs)?",
+                "What incident history exists (failures, downtime)?",
+                "What response SLAs apply to failures (critical systems first)?"
+            ]},
+            {"title": "Contracts & staff", "questions": [
+                "Which maintenance contracts and vendors are in place?",
+                "Who is on the engineering staff, and which skills are covered?",
+                "Which budget applies to maintenance and repairs?"
+            ]},
+            {"title": "Deliverable", "questions": [
+                "What management scope do you expect (tracking, monitoring organization, vendor coordination, reporting)?",
+                "What reporting format and frequency do you need?",
+                "What compliance requirements apply (safety, energy audits)?"
+            ]}
+        ]},
+
+        "9-1": {"sections": [
+            {"title": "Goals & offer", "questions": [
+                "What is the campaign goal (requests, calls, sales, brand awareness)?",
+                "Which products/services are promoted, with what prices/margins?",
+                "Which website/landing page will ads lead to (URL)? Is it ready?",
+                "What geography and language should campaigns target?"
+            ]},
+            {"title": "Budget & account", "questions": [
+                "What monthly advertising budget is planned (currency)?",
+                "Is there an existing Google Ads account (client ID, access)?",
+                "Have you run Google Ads before? Share results if available.",
+                "Who approves creatives and budget spending?"
+            ]},
+            {"title": "Tracking & analytics", "questions": [
+                "Is conversion tracking set up (Google Analytics, tag manager, CRM integration)?",
+                "What counts as a conversion (form, call, purchase)?",
+                "Which CRM/reporting will verify lead quality?"
+            ]},
+            {"title": "Content & priorities", "questions": [
+                "Which keywords/phrases do clients use, if known?",
+                "Which competitors should we target or exclude?",
+                "Are photo/video creatives available, or should they be prepared?",
+                "What results do you consider a success after the first month?"
+            ]}
+        ]},
+
+        "9-2": {"sections": [
+            {"title": "Business & channels", "questions": [
+                "What business and offering is promoted?",
+                "Which social channels matter (Instagram, Facebook, TikTok, Telegram, YouTube)? Prioritize.",
+                "What are current account stats (followers, activity) if accounts exist?"
+            ]},
+            {"title": "Audience & tone", "questions": [
+                "Who is the target audience (age, interests, geography)?",
+                "What tone should content have (expert, friendly, bold)?",
+                "Which competitors or reference accounts do you like?"
+            ]},
+            {"title": "Content & assets", "questions": [
+                "Which content types are needed (posts, reels, stories, UGC)?",
+                "What publication frequency do you expect per week?",
+                "What brand assets exist (logo, photos, brand book)? Who provides photo/video shooting?",
+                "Should content be in which language(s)?"
+            ]},
+            {"title": "Goals & budget", "questions": [
+                "What is the goal (followers, leads, sales, brand awareness)?",
+                "What budget applies to content production and ad boosting (monthly)?",
+                "How will results be measured (growth, engagement, leads)?"
+            ]}
+        ]},
+
+        "9-3": {"sections": [
+            {"title": "Site & current state", "questions": [
+                "Which website is optimized (URL, platform/CMS)?",
+                "Is Google Search Console / analytics access available?",
+                "What current traffic and positions do you know (attach export if available)?"
+            ]},
+            {"title": "Semantics & market", "questions": [
+                "Which products/services/pages are priority for promotion?",
+                "Which keywords are most important, if known?",
+                "Who are your SEO competitors (sites ranking where you want to rank)?",
+                "What geography and languages are targeted?"
+            ]},
+            {"title": "Resources & constraints", "questions": [
+                "Who will implement on-page changes (your developer, our team)?",
+                "Is there a content resource for articles (who writes, how often)?",
+                "Are there restrictions on link building or content types?",
+                "Have you had SEO work before (what was done, results)?"
+            ]},
+            {"title": "Goals & reporting", "questions": [
+                "What results do you expect and in which timeframe (top-10 positions, traffic growth)?",
+                "Which KPIs matter (positions, traffic, leads from search)?",
+                "What reporting cadence do you want (monthly)?"
+            ]}
+        ]},
+
+        "9-4": {"sections": [
+            {"title": "Objective & platforms", "questions": [
+                "What is the campaign objective (leads, messages, traffic, followers, sales)?",
+                "Which platforms are prioritized (LinkedIn, Facebook, Instagram, all)?",
+                "What geography, languages and audience demographics apply?"
+            ]},
+            {"title": "Audience & offer", "questions": [
+                "Describe the target audience segments (roles, industries, interests).",
+                "What is offered, at what price, and what is the main message?",
+                "Do you have client lists for remarketing (e-mail/phone lists)?"
+            ]},
+            {"title": "Budget & assets", "questions": [
+                "What budget and campaign duration apply?",
+                "Are ad accounts and business manager accounts set up (access)?",
+                "Are creatives available, or should they be prepared (formats, languages)?",
+                "Do landing pages exist for each audience, or should we direct all traffic to one page?"
+            ]},
+            {"title": "Measurement", "questions": [
+                "How will results be measured (pixel, conversions, CRM data)?",
+                "What past campaign data exists?",
+                "What result would you consider successful (cost per lead below X)?"
+            ]}
+        ]},
+
+        "9-5": {"sections": [
+            {"title": "Product & market", "questions": [
+                "What product/service is the strategy for, and what is its advantage?",
+                "Which market and segments are targeted?",
+                "Who are the main competitors, and what do they do in marketing?"
+            ]},
+            {"title": "Audience & funnel", "questions": [
+                "Describe your client personas (who buys, why, how they decide).",
+                "What does your sales funnel look like today (sources - leads - sales, conversion numbers)?",
+                "What is the average check and LTV, if known?"
+            ]},
+            {"title": "Resources & history", "questions": [
+                "What marketing budget is available (monthly/yearly)?",
+                "Which channels have you used before, and with what results?",
+                "What team/resources exist for marketing (in-house, outsource)?"
+            ]},
+            {"title": "Goals & deliverable", "questions": [
+                "What goals must the strategy achieve (leads, revenue, awareness) and by when?",
+                "What deliverable do you expect (channel plan, content strategy, budget allocation, media calendar)?",
+                "Who approves the strategy on your side?"
+            ]}
+        ]},
+
+        "9-6": {"sections": [
+            {"title": "Materials & formats", "questions": [
+                "Which materials are needed (banners, flyers, brochures, videos, merch)?",
+                "What formats and sizes are required (print specs, digital resolutions)?",
+                "How many variants/versions are expected?"
+            ]},
+            {"title": "Message & audience", "questions": [
+                "What is the key message and call to action for each material?",
+                "Who is the audience of these materials?",
+                "Which languages are required?"
+            ]},
+            {"title": "Assets & production", "questions": [
+                "What brand assets exist (logo, fonts, photo bank, brand book)?",
+                "Is copy ready, or should text be written?",
+                "Who prints/publishes materials (print shop specs)?",
+                "Is photo/video shooting needed (objects, location)?"
+            ]},
+            {"title": "Timeline & references", "questions": [
+                "What is the deadline and any event tied to it?",
+                "Show examples of materials you like/dislike.",
+                "How many review rounds are acceptable?"
+            ]}
+        ]},
+
+        "9-7": {"sections": [
+            {"title": "Content types & channels", "questions": [
+                "Which content types are needed (articles, posts, video scripts, e-mail newsletters, product descriptions)?",
+                "For which channels/platforms is the content intended?",
+                "What volume is expected per month (pieces, words)?"
+            ]},
+            {"title": "Topics & style", "questions": [
+                "Which topics should be covered? Is there a content plan, or should we propose one?",
+                "What tone and style guide applies (attach examples)?",
+                "Are SEO keywords provided, or should we research them?",
+                "Which languages are required?"
+            ]},
+            {"title": "Expertise & workflow", "questions": [
+                "Are subject-matter experts available for interviews/fact-checking? Who?",
+                "What is the review and approval workflow (who signs off)?",
+                "Who publishes content, or should we handle publishing?"
+            ]},
+            {"title": "Goals & metrics", "questions": [
+                "What should content achieve (traffic, engagement, leads, brand trust)?",
+                "How will results be measured (views, positions, conversions)?",
+                "What is the start date and minimum commitment period?"
+            ]}
+        ]},
+
+        "9-8": {"sections": [
+            {"title": "Campaigns & period", "questions": [
+                "Which campaigns/channels must be analyzed (Google, Meta, TikTok, e-mail)?",
+                "For which period (last month/quarter)?",
+                "What was spent per channel, if known?"
+            ]},
+            {"title": "Data access", "questions": [
+                "Is access available to ad accounts and analytics (view level)?",
+                "Is CRM data available to connect spend with sales?",
+                "What counts as a conversion in your reports (lead, qualified lead, sale)?"
+            ]},
+            {"title": "Questions & depth", "questions": [
+                "Which questions must the analysis answer (where budget is wasted, which channel scales best)?",
+                "Should channel-level or campaign-level breakdown be provided?",
+                "Are there benchmarks/targets (target CPA, ROMI)?"
+            ]},
+            {"title": "Deliverable", "questions": [
+                "What deliverable do you expect (report with findings, dashboard, budget reallocation plan)?",
+                "Is this one-off or recurring (monthly)?",
+                "Who receives the results and decides on changes?"
+            ]}
+        ]},
+
+        "9-9": {"sections": [
+            {"title": "Accounts & scope", "questions": [
+                "Which social accounts must be managed (platforms, handles)?",
+                "What is the scope (content only, publishing, community management, ads boosting)?",
+                "What are current account stats (followers, engagement)?"
+            ]},
+            {"title": "Content & calendar", "questions": [
+                "Who prepares the content plan (we propose, you approve)?",
+                "What posting frequency and formats apply (posts/week, reels, stories)?",
+                "What visual style assets exist (brand book, photo bank)?",
+                "Which languages are required?"
+            ]},
+            {"title": "Community & escalation", "questions": [
+                "Should comments and messages be answered (response time SLA, tone)?",
+                "Which topics require escalation to you (complaints, legal, crisis)?",
+                "Who approves sensitive replies?"
+            ]},
+            {"title": "Reporting & budget", "questions": [
+                "What reporting do you expect (monthly stats, content report)?",
+                "What budget applies to boosting (monthly, who approves spends)?",
+                "What goals apply for the first 3 months?"
+            ]}
+        ]},
+
+        "10-1": {"sections": [
+            {"title": "Learning goal", "questions": [
+                "Which programming language/stack should be learned (Python, JavaScript, PHP, 1C, other)?",
+                "What is the goal (career switch, upskill for work, build a specific project)?",
+                "What experience level do students have now (complete beginners, some coding)?"
+            ]},
+            {"title": "Format & schedule", "questions": [
+                "What format is preferred (online, offline, hybrid, recorded lessons)?",
+                "How many students are in the group, or is it individual?",
+                "What schedule suits (evenings, weekends, intensity per week)?",
+                "What total duration is expected (weeks/months)?"
+            ]},
+            {"title": "Content & practice", "questions": [
+                "Which topics must be covered (list or let us propose a program)?",
+                "Should practice use real projects/company tasks?",
+                "Is homework review and feedback needed?",
+                "Are certificates/assessments required at the end?"
+            ]},
+            {"title": "Logistics", "questions": [
+                "Which platform/venue applies (Zoom, our classroom)?",
+                "What budget applies?",
+                "When should the course start?"
+            ]}
+        ]},
+
+        "10-2": {"sections": [
+            {"title": "Audience & level", "questions": [
+                "Who is the audience (managers, marketers, accountants, engineers) and how many people?",
+                "What is their current AI skill level (never used, occasional users)?",
+                "What devices/tools do they have access to (PC, ChatGPT accounts)?"
+            ]},
+            {"title": "Tasks & tools", "questions": [
+                "Which workplace tasks should AI help with (texts, analysis, images, routine operations)?",
+                "Which tools should be covered (ChatGPT, Claude, Midjourney, local tools, company-restricted set)?",
+                "Are there company policies restricting AI tools usage?"
+            ]},
+            {"title": "Format & practice", "questions": [
+                "What format and duration apply (workshop, series of sessions)?",
+                "Should practice be based on real company tasks/documents?",
+                "Which language should training be in (RU/EN/KY)?"
+            ]},
+            {"title": "Outcome", "questions": [
+                "How will learning success be measured (tasks automated, time saved, usage stats)?",
+                "When should training take place?",
+                "Should follow-up support be included after sessions?"
+            ]}
+        ]},
+
+        "10-3": {"sections": [
+            {"title": "Team & gap", "questions": [
+                "Which team/department is trained (size, roles, current skill level)?",
+                "What skills gap should the training close (describe how work suffers today)?",
+                "What business goal drives the training?"
+            ]},
+            {"title": "Program & format", "questions": [
+                "What program scope is expected (topics list or let us design)?",
+                "What format and duration apply (intensive, weekly sessions, online/offline)?",
+                "Should training use real company cases and data?",
+                "Which language should materials and sessions be in?"
+            ]},
+            {"title": "Assessment & logistics", "questions": [
+                "Is pre-testing needed to split groups?",
+                "How should progress be assessed (tests, practical tasks)?",
+                "What logistics apply (platform, venue, equipment)?"
+            ]},
+            {"title": "Outcome & budget", "questions": [
+                "What success criteria apply (skills applied in work, test scores)?",
+                "What budget applies?",
+                "When should training start?"
+            ]}
+        ]},
+
+        "10-4": {"sections": [
+            {"title": "Audience & topic", "questions": [
+                "Who is the webinar audience (internal staff, clients, public) and how many participants?",
+                "Which process/topic should the webinar focus on?",
+                "What should participants be able to do after the webinar?"
+            ]},
+            {"title": "Format & platform", "questions": [
+                "What format applies (lecture + Q&A, workshop with practice)?",
+                "What duration is planned (60 min, half-day)?",
+                "Which platform is preferred (Zoom, Teams, YouTube live)?",
+                "Should the webinar be recorded, and who gets the recording?"
+            ]},
+            {"title": "Interactivity & materials", "questions": [
+                "How interactive should it be (polls, demos, exercises)?",
+                "What materials should be prepared (slides, handouts, checklists)?",
+                "Which language should the webinar be in?"
+            ]},
+            {"title": "Date & follow-up", "questions": [
+                "What date/time and timezone apply?",
+                "Should follow-up materials be sent to participants?",
+                "How will success be measured (attendance, feedback survey)?"
+            ]}
+        ]},
+
+        "10-5": {"sections": [
+            {"title": "System & users", "questions": [
+                "Which CRM system and version is used (Bitrix24, 1C, AmoCRM, other)?",
+                "How many users will be trained, in which roles?",
+                "What is their current level with the CRM (new users, migrating from another)?"
+            ]},
+            {"title": "Processes to cover", "questions": [
+                "Which CRM processes must training cover (leads, deals, tasks, reports, telephony)?",
+                "Is the CRM already customized to your processes? Provide access or screenshots.",
+                "Which daily routines cause most questions today?"
+            ]},
+            {"title": "Format & practice", "questions": [
+                "What format applies (online, offline, recorded)?",
+                "Should practice happen in a training copy with sample data?",
+                "Which language should training be in?"
+            ]},
+            {"title": "Schedule & outcome", "questions": [
+                "What schedule and duration apply?",
+                "How will results be checked (practical tasks, adoption metrics)?",
+                "Should post-training support be included (Q&A channel, follow-up session)?"
+            ]}
+        ]},
+
+        "10-6": {"sections": [
+            {"title": "Topic & audience", "questions": [
+                "What is the seminar topic, and which key questions should it address?",
+                "Who is the audience (entrepreneurs, managers, students) and what level?",
+                "How many participants are expected?"
+            ]},
+            {"title": "Format & platform", "questions": [
+                "What format applies (lecture, lecture + practical part, discussion)?",
+                "What duration is planned?",
+                "Which platform will be used (Zoom, Meet), and who hosts the link?",
+                "Should the seminar be recorded?"
+            ]},
+            {"title": "Materials & language", "questions": [
+                "What materials should be prepared (slides, handouts, checklist)?",
+                "Which language will the seminar be in?",
+                "Should participants receive materials afterwards?"
+            ]},
+            {"title": "Date & promotion", "questions": [
+                "What date/time and timezone apply?",
+                "Should an announcement text be prepared for promotion?",
+                "How will success be measured (attendance, feedback)?"
+            ]}
+        ]},
+
+        "10-7": {"sections": [
+            {"title": "Topic & audience", "questions": [
+                "What topic must the materials cover, and within what scope?",
+                "Who is the audience (beginners, practitioners, managers) and what background do they have?",
+                "What should readers be able to do after studying the materials?"
+            ]},
+            {"title": "Format & structure", "questions": [
+                "What format applies (guide, presentation, workbook, video script, online module)?",
+                "What volume is expected (pages, lessons, minutes)?",
+                "What structure is preferred (theory + examples + practice + tests)?",
+                "Should real company cases/examples be included?"
+            ]},
+            {"title": "Assets & language", "questions": [
+                "Do existing materials exist to reuse (documents, slides)?",
+                "Which language should materials be in?",
+                "Are illustrations/diagrams needed (who prepares them)?"
+            ]},
+            {"title": "Delivery & review", "questions": [
+                "In which form should materials be delivered (PDF, slides file, editable source)?",
+                "How many review rounds are planned?",
+                "When are materials needed (for which training date)?"
+            ]}
+        ]},
+
+        "10-8": {"sections": [
+            {"title": "Business question", "questions": [
+                "Which specific business question or decision needs consultation?",
+                "What is the current state of the business (stage, numbers, resources)?",
+                "What has already been tried or advised on this question?"
+            ]},
+            {"title": "Context & constraints", "questions": [
+                "What constraints apply (budget, time, staff, regulation)?",
+                "What data/documents can you share before the session?",
+                "Who participates in the consultation from your side?"
+            ]},
+            {"title": "Format & language", "questions": [
+                "What format applies (one-off session, series of sessions)?",
+                "What duration and schedule suit you?",
+                "Which language should the consultation be in?",
+                "Online or in person?"
+            ]},
+            {"title": "Outcome", "questions": [
+                "What outcome do you expect (action plan, decision, validation of idea, contacts)?",
+                "Should a written summary of recommendations be prepared?",
+                "When do you want to hold the first session?"
+            ]}
+        ]},
+
+        "11-1": {"sections": [
+            {"title": "Property profile", "questions": [
+                "Describe the property: hotel/apartment count, room types and capacity per type.",
+                "What rate plans exist (seasons, weekday/weekend pricing, occupancy-based rates)?",
+                "Do you have several properties/locations to manage in one system?"
+            ]},
+            {"title": "Booking flow & policies", "questions": [
+                "Should booking be instant or require confirmation by staff?",
+                "What payment rules apply (online prepayment, deposit, payment on arrival)? Which payment methods?",
+                "What is the cancellation/prepayment policy (deadlines, penalties)?",
+                "Do you accept walk-in/phone bookings that must be entered into the system?"
+            ]},
+            {"title": "Integrations", "questions": [
+                "Which PMS/channel manager is used (name, version), or should the system replace it?",
+                "Which channels must sync (Booking.com, Airbnb, site)? Provide API details.",
+                "Should the site show real-time availability from the system?",
+                "Are there integrations with door locks, POS, or accounting?"
+            ]},
+            {"title": "Content & languages", "questions": [
+                "Which languages should the booking interface support?",
+                "In which currency are prices shown and charged?",
+                "Are photos and descriptions of rooms ready? Who provides them?"
+            ]},
+            {"title": "Reporting & volume", "questions": [
+                "What booking volume do you expect per month (high/low season)?",
+                "Which reports do you need (occupancy, revenue by channel, cancellations)?",
+                "When should the system be live (season start)?"
+            ]}
+        ]},
+
+        "11-2": {"sections": [
+            {"title": "Services & staff", "questions": [
+                "Which services are booked (list with duration and price)?",
+                "How many specialists/staff provide services, and what are their individual schedules?",
+                "Are there several locations/branches for booking?"
+            ]},
+            {"title": "Booking rules", "questions": [
+                "What booking rules apply (minimum lead time, cancellation window, buffer between appointments)?",
+                "Can clients choose a specific specialist, or is any specialist acceptable?",
+                "Are group sessions or several clients per slot possible?",
+                "Do returning clients need personal accounts with history?"
+            ]},
+            {"title": "Notifications & payment", "questions": [
+                "Which reminders/notifications are required (SMS, WhatsApp, e-mail) and when (24h before, 1h before)?",
+                "Is prepayment or deposit required for some services?",
+                "Which payment methods should be supported online?"
+            ]},
+            {"title": "Integration & languages", "questions": [
+                "Where should booking be embedded (website, social pages, widget)?",
+                "Should bookings sync with staff personal calendars (Google/Outlook)?",
+                "Which languages should the interface support?",
+                "What reporting do you need (bookings by specialist, no-show rate)?"
+            ]}
+        ]},
+
+        "11-3": {"sections": [
+            {"title": "Fleet & routes", "questions": [
+                "What transport is offered (vehicle types, capacity, count)?",
+                "Which routes/schedules apply (fixed routes, on-demand, intercity)?",
+                "What pricing rules apply (per km, per seat, per hour, seasonal rates)?"
+            ]},
+            {"title": "Booking flow", "questions": [
+                "Describe the booking flow: search (dates, route) - quote - reservation - confirmation.",
+                "Is instant confirmation possible, or does a dispatcher approve?",
+                "What passenger data must be collected (documents, contacts, luggage)?",
+                "Should clients see real seat/vehicle availability?"
+            ]},
+            {"title": "Operations & documents", "questions": [
+                "How are drivers/crews assigned to bookings?",
+                "Which documents should the system generate (vouchers, tickets, invoices)?",
+                "Which notifications are needed (confirmation, reminder, changes)?"
+            ]},
+            {"title": "Payments & integrations", "questions": [
+                "Which payment methods apply (online, on boarding, invoice for companies)?",
+                "Which integrations are needed (maps, accounting, corporate clients' portals)?",
+                "What booking volume is expected monthly, and which languages are required?"
+            ]}
+        ]},
+
+        "11-4": {"sections": [
+            {"title": "Equipment catalog", "questions": [
+                "What equipment is offered for reservation (types, units, specs)?",
+                "How many units of each type exist?",
+                "What availability constraints apply (maintenance windows, buffer between rentals)?"
+            ]},
+            {"title": "Reservation flow", "questions": [
+                "Who can reserve (internal staff, external clients, partners) and with which approval steps?",
+                "Is instant confirmation possible, or is each request approved?",
+                "What periods/quotas apply (max duration, per-user limits)?",
+                "Should recurring reservations be supported (weekly rental)?"
+            ]},
+            {"title": "Handover & liability", "questions": [
+                "What handover protocol applies (condition check, photos, signature)?",
+                "Are deposits or penalties required (amounts, rules)?",
+                "Who is responsible for damage assessment?"
+            ]},
+            {"title": "Integration & reporting", "questions": [
+                "Which systems must be integrated (inventory, accounting, site)?",
+                "What reporting do you need (utilization, revenue per unit, overdue returns)?",
+                "Which languages and notification types are required?"
+            ]}
+        ]},
+
+        "11-5": {"sections": [
+            {"title": "Purpose & entities", "questions": [
+                "What is the calendar for (client appointments, resource planning, both)?",
+                "Which entities need scheduling (staff, rooms, equipment, vehicles)?",
+                "How many entities, and what are their working schedules (hours, days off)?"
+            ]},
+            {"title": "Slot rules", "questions": [
+                "What slot rules apply (duration, buffers, max per day, capacity per slot)?",
+                "Can several entities be booked in one slot, or is it exclusive?",
+                "How are breaks/lunches and holidays handled?",
+                "What lead time and cancellation rules apply?"
+            ]},
+            {"title": "Access & views", "questions": [
+                "Who sees the calendar (public booking page, internal planners, both)?",
+                "Which views are needed (day/week/month, timeline, list)?",
+                "Should clients pick a specific entity, or is 'any available' acceptable?"
+            ]},
+            {"title": "Integration & notifications", "questions": [
+                "Should it sync with external calendars (Google/Outlook) or a website widget?",
+                "Which reminders/notifications are required and through which channels?",
+                "Which languages, timezone and reporting (occupancy, busy hours) apply?"
+            ]}
+        ]},
+
+        "11-6": {"sections": [
+            {"title": "Service & scope", "questions": [
+                "Which booking service requires support (your own platform or a third-party system)? Name and version/link.",
+                "What support scope is needed (configuration, content updates, integrations, user issues, analytics)?",
+                "What is explicitly out of scope?"
+            ]},
+            {"title": "Volumes & SLA", "questions": [
+                "What booking volume passes per month (high/low season)?",
+                "Which support hours and response times do you require?",
+                "Which channels are used for requests (e-mail, chat, phone)?"
+            ]},
+            {"title": "User journeys", "questions": [
+                "Which user journeys have priority (new booking, modification, cancellation, refund)?",
+                "What are the most frequent issues clients face today?",
+                "Who confirms resolutions on your side?"
+            ]},
+            {"title": "Integrations & languages", "questions": [
+                "Which integrations must be maintained (payment, channels, calendar sync)?",
+                "Which languages does support require?",
+                "What reporting do you expect (issues summary, response times)?"
+            ]}
+        ]},
+
+        "12-1": {"sections": [
+            {"title": "Software & scope", "questions": [
+                "Which proprietary software requires a licence (name, vendor, version/edition)?",
+                "What licence scope is needed (users, servers, sites, installations)?",
+                "What deployment environment applies (on-premise specs, cloud)?"
+            ]},
+            {"title": "Term & licensee", "questions": [
+                "What licence term applies (perpetual, annual subscription, start date)?",
+                "Who is the licensee (legal entity details, address)?",
+                "Are there existing licences/upgrades to account for?"
+            ]},
+            {"title": "Support & rights", "questions": [
+                "Should support and updates be included (level, response times)?",
+                "Are transfer/resale rights needed?",
+                "What usage restrictions must be documented (territory, industry)?"
+            ]},
+            {"title": "Budget & process", "questions": [
+                "What budget and payment terms apply (one-off, installments, currency)?",
+                "When is the licence needed (project deadline)?",
+                "Who signs the licence agreement on your side?"
+            ]}
+        ]},
+
+        "12-2": {"sections": [
+            {"title": "Product & plan", "questions": [
+                "Which software product is the subscription for (name, plan tier)?",
+                "How many users/seats are needed now, and what growth is expected?",
+                "Which modules/features must be included?"
+            ]},
+            {"title": "Billing & term", "questions": [
+                "What billing period applies (monthly, annual, multi-year discount)?",
+                "What is the budget limit?",
+                "When should the subscription start, and are there renewal/cancellation rules you require?"
+            ]},
+            {"title": "Features & access", "questions": [
+                "What integration/API access level is required?",
+                "Is data migration/onboarding included in expectations?",
+                "What admin and support expectations apply (response times, language)?"
+            ]},
+            {"title": "Environment", "questions": [
+                "Is a trial period needed first?",
+                "What security requirements apply (SSO, 2FA, data location)?",
+                "Who administers the subscription on your side?"
+            ]}
+        ]},
+
+        "12-3": {"sections": [
+            {"title": "Platform & scale", "questions": [
+                "Which platform is licensed (name, purpose, scale of use)?",
+                "What licensing model is preferred (per user, per core, per site, consumption-based)?",
+                "What deployment scale applies (instances, environments: production/staging/testing)?"
+            ]},
+            {"title": "Terms & constraints", "questions": [
+                "What negotiation constraints apply (liability caps, SLA terms, payment terms)?",
+                "Are there existing agreements or discounts to consider?",
+                "What compliance requirements must the licence satisfy (export, data residency)?"
+            ]},
+            {"title": "Budget & process", "questions": [
+                "What budget envelope applies (initial + annual)?",
+                "What procurement process must be followed (tender, approvals)?",
+                "When must licensing be arranged (project date)?"
+            ]},
+            {"title": "Deliverable", "questions": [
+                "What deliverable do you expect (licensing options comparison, terms negotiation, arrangement)?",
+                "Who makes the final licensing decision?",
+                "Who reviews legal terms on your side?"
+            ]}
+        ]},
+
+        "12-4": {"sections": [
+            {"title": "Product & rights", "questions": [
+                "For which product/content are usage rights arranged (software, design, content, technology)?",
+                "Who is the rights holder, and what is the current rights status?",
+                "What rights scope is needed (territory, duration, channels, exclusivity)?"
+            ]},
+            {"title": "Usage & restrictions", "questions": [
+                "How will the product be used (advertising, resale, embedding in your product)? Give usage examples.",
+                "Is sublicensing or transfer to partners required?",
+                "Which restrictions are unacceptable to you (attribution, field-of-use limits)?"
+            ]},
+            {"title": "Commercial terms", "questions": [
+                "What payment model is considered (one-off fee, royalties percentage, per-use)?",
+                "What term and renewal conditions apply?",
+                "What budget applies?"
+            ]},
+            {"title": "Process", "questions": [
+                "Who reviews legal terms on your side?",
+                "When are rights needed (launch/project date)?",
+                "What happens if terms are not agreed (alternative products/sources)?"
+            ]}
+        ]},
+
+        "12-5": {"sections": [
+            {"title": "Technology & IP", "questions": [
+                "Describe the technology to commercialize (what it does, advantages).",
+                "What is the IP status (patents, know-how, trademarks, protection countries)?",
+                "What development stage is it at (concept, prototype, production-ready)?"
+            ]},
+            {"title": "Market & model", "questions": [
+                "Which industries/applications are the best fit?",
+                "Which monetization model is preferred (licence, sale of rights, joint venture, own production)?",
+                "Who are potential customers/licensees (profile, examples)?"
+            ]},
+            {"title": "Resources & geography", "questions": [
+                "What materials exist (demos, specs, test results)?",
+                "Which markets/geography are targeted first?",
+                "Can the inventors/team participate in promotion and support?"
+            ]},
+            {"title": "Deliverable", "questions": [
+                "What deliverable do you expect (go-to-market plan, commercial offering, partner shortlist)?",
+                "What pricing/revenue expectations apply?",
+                "Who decides on partnership offers on your side?"
+            ]}
+        ]}
+
+    }
+}

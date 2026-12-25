@@ -1,4 +1,7 @@
 *.log
+*.mimosa
+*.v2c
+*.video_agent
 .DS_Store
 .env.backup
 .env.production

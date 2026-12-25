@@ -1,0 +1,677 @@
+{
+    "_comment": "Service configuration questionnaires, part 2: IT-CONSULTING, BUSINESS, FINANCE, MANAGEMENT.",
+
+    "services": {
+
+        "4-1": {"sections": [
+            {"title": "Audit scope", "questions": [
+                "What must be audited (infrastructure, software portfolio, security, licences, processes)? Prioritize.",
+                "Which systems and departments are in scope, and which are excluded?",
+                "What triggered the audit (incidents, costs, planned growth, investor request)?"
+            ]},
+            {"title": "Access & materials", "questions": [
+                "What documentation exists (network scheme, server list, licences, contracts)? Provide what you have.",
+                "Who will grant access to systems and arrange interviews with staff?",
+                "Are there previous audit reports with findings still open?"
+            ]},
+            {"title": "Constraints & compliance", "questions": [
+                "Which restrictions apply during the audit (no downtime, no access to certain data)?",
+                "Are there compliance requirements to check against (personal data law, industry standards)?",
+                "Which business processes are critical and must not be disturbed?"
+            ]},
+            {"title": "Deliverables", "questions": [
+                "What result do you expect (report with prioritized findings, roadmap, cost estimate)?",
+                "In which format and language should the report be prepared?",
+                "Who receives the results and makes decisions based on them?",
+                "What is the deadline for the audit?"
+            ]}
+        ]},
+
+        "4-2": {"sections": [
+            {"title": "Business need", "questions": [
+                "Which business task should the software solve (accounting, sales, projects, communication)? Describe the process.",
+                "What must-have requirements does the software absolutely need (functions, reports, integrations)?",
+                "Which users will work with it (count, roles, IT skill level)?"
+            ]},
+            {"title": "Constraints", "questions": [
+                "What budget range is acceptable (licence + implementation + year of support)?",
+                "Do you prefer cloud or on-premise, and why?",
+                "Which existing systems must the new software integrate with?",
+                "Is data migration from the current system required? Volume and format."
+            ]},
+            {"title": "Preferences", "questions": [
+                "Are there systems you already consider (names, why)?",
+                "Which vendor criteria matter (interface language, local support, market presence, references)?",
+                "Who influences the decision (IT, finance, director) and who signs off?"
+            ]},
+            {"title": "Deliverable", "questions": [
+                "What comparison format do you expect (scorecard, shortlist with recommendation, TCO calculation)?",
+                "What is the deadline for the decision?",
+                "Should we also plan implementation after selection?"
+            ]}
+        ]},
+
+        "4-3": {"sections": [
+            {"title": "Project outline", "questions": [
+                "Describe the product/system the specification is written for and its main purpose.",
+                "Who are the end users, and what will they achieve with the system?",
+                "Is this a new project or a specification for changing an existing system?"
+            ]},
+            {"title": "Requirements", "questions": [
+                "List the features you already know, marking must-have / should-have / nice-to-have.",
+                "Which integrations and platforms are involved?",
+                "What non-functional requirements exist (speed, security, number of users, availability)?"
+            ]},
+            {"title": "Materials & stakeholders", "questions": [
+                "Do you have any drafts, wireframes, old specifications or proposals? Provide them.",
+                "Who provides clarifications when questions arise during writing?",
+                "Who approves the final specification?"
+            ]},
+            {"title": "Boundaries", "questions": [
+                "What budget or timeline constraints must the specification respect?",
+                "What acceptance criteria will you use to consider the project successful?",
+                "What is explicitly out of scope?"
+            ]}
+        ]},
+
+        "4-4": {"sections": [
+            {"title": "Company & goals", "questions": [
+                "Describe the company: industry, size, structure, main operations.",
+                "What is the company strategy for the next 2-3 years (growth, efficiency, new markets)?",
+                "What does \"digital transformation\" mean for you specifically - which results do you expect?"
+            ]},
+            {"title": "Current state", "questions": [
+                "Which digital systems are in use today (list with short notes on satisfaction)?",
+                "Which processes are still manual (documents, approvals, reporting)?",
+                "Where do you feel the biggest friction (slow reporting, lost documents, no control)?"
+            ]},
+            {"title": "Resources & constraints", "questions": [
+                "What budget envelope is realistic for the next 12-36 months?",
+                "Is there an IT person/team inside the company? Size and skills.",
+                "Which constraints apply (regulation, staff resistance, seasonality)?"
+            ]},
+            {"title": "Priorities & governance", "questions": [
+                "Which quick wins would you like in the first 3-6 months?",
+                "Who will steer the transformation on your side (committee, director, CIO)?",
+                "How will progress be measured (KPIs, milestones)?"
+            ]}
+        ]},
+
+        "4-5": {"sections": [
+            {"title": "System choice", "questions": [
+                "Which CRM/ERP is chosen (name, edition, licences bought), or do you need help choosing first?",
+                "Is it already installed? Who is the vendor/partner implementing it?",
+                "What licences are available (users count, modules)?"
+            ]},
+            {"title": "Processes & data", "questions": [
+                "Which processes must be configured in the system (sales, marketing, warehouse, finance)? Describe the top-3.",
+                "Which data will be loaded (clients, products, balances, history)? Volume and format.",
+                "Which documents/reports the system must produce from day one?"
+            ]},
+            {"title": "Integrations", "questions": [
+                "Which systems must be connected (telephony, website, 1C, bank, WhatsApp)?",
+                "Do you need e-mail/marketing integration?",
+                "Are there industry-specific integrations (marketplaces, logistics)?"
+            ]},
+            {"title": "Team & go-live", "questions": [
+                "How many users per role, and who is the internal project owner?",
+                "What training is needed (per role, format, language)?",
+                "Preferred go-live approach (all at once / by department) and target date?",
+                "What support do you expect in the first month after launch?"
+            ]}
+        ]},
+
+        "4-6": {"sections": [
+            {"title": "Inventory & topology", "questions": [
+                "List your IT assets: servers (physical/virtual), network equipment, storage, cloud services.",
+                "Is a network scheme or inventory document available? Provide it.",
+                "How many users work in the network, and from which locations (offices, remote)?"
+            ]},
+            {"title": "Current state", "questions": [
+                "What problems do you experience (slow systems, outages, Wi-Fi issues, security doubts)?",
+                "Is monitoring in place? Which tools?",
+                "How are backups organized today, and when was the last restore test?"
+            ]},
+            {"title": "Plans & constraints", "questions": [
+                "What changes are planned (new office, more staff, new systems)?",
+                "Which constraints apply during assessment (no reboots, business hours only)?",
+                "Are there compliance/security requirements to assess against?"
+            ]},
+            {"title": "Deliverable", "questions": [
+                "What do you expect as output (assessment report, upgrade plan, budget estimate)?",
+                "Which language and format?",
+                "Who receives the results and approves next steps?"
+            ]}
+        ]},
+
+        "4-7": {"sections": [
+            {"title": "Project context", "questions": [
+                "Describe the project: goal, scope, current status (not started / running / stalled).",
+                "Which contractors/vendors participate, and what do each of them do?",
+                "Is there a plan, budget and deadline agreed? Provide documents if available."
+            ]},
+            {"title": "Team & governance", "questions": [
+                "Who represents the customer side (project owner, deputies)?",
+                "How are decisions made (weekly meeting, by request, committee)?",
+                "What are the known risks or conflicts in the project?"
+            ]},
+            {"title": "Management needs", "questions": [
+                "What management scope do you need (planning, status control, contractor coordination, budget tracking)?",
+                "Which reporting do you expect (frequency, format, language)?",
+                "Which tools are acceptable (Jira, Trello, Gantt spreadsheets)?"
+            ]},
+            {"title": "Success & horizon", "questions": [
+                "What is the project deadline and key milestones?",
+                "How will you measure that management is effective (on-time milestones, budget within plan)?",
+                "Who can escalate blocking issues immediately?"
+            ]}
+        ]},
+
+        "5-1": {"sections": [
+            {"title": "Business & market", "questions": [
+                "Describe the business: history, industry, current revenue streams and their shares.",
+                "Which markets and client segments do you serve today?",
+                "Which competitors do you consider closest to you?"
+            ]},
+            {"title": "Growth directions", "questions": [
+                "Which growth directions are you considering (new products, new segments, new regions, partnerships)?",
+                "What hypotheses do you already have about them?",
+                "Which resources are available for growth (team, capital, technology)?"
+            ]},
+            {"title": "Constraints & data", "questions": [
+                "Which constraints apply (legal, capital, staff, seasonality)?",
+                "What data can you provide (sales stats, client lists, financial summaries)?",
+                "What decisions should the analysis support (enter market, launch product, pivot)?"
+            ]},
+            {"title": "Deliverable", "questions": [
+                "What deliverable do you expect (directions memo, feasibility comparison, action plan)?",
+                "What horizon should the plan cover (6 months, 1 year)?",
+                "Who receives the results and decides next steps?"
+            ]}
+        ]},
+
+        "5-2": {"sections": [
+            {"title": "Strategy context", "questions": [
+                "Describe the mission and current strategy of the company (official documents available?).",
+                "Summarize the financial position (revenue, profitability, dynamics) - figures or ranges.",
+                "What market position do you hold (share, place among competitors)?"
+            ]},
+            {"title": "Goals & priorities", "questions": [
+                "What goals do you set for 1-3 years (revenue, share, products, regions)?",
+                "Which strategic decisions are currently pending?",
+                "Which priorities are non-negotiable (keep all clients, stay premium, stay regional)?"
+            ]},
+            {"title": "Resources & risks", "questions": [
+                "What resources are available for execution (team, capital, partners)?",
+                "What is your risk appetite (conservative / balanced / ambitious)?",
+                "Which risks concern you most (competitors, regulation, staff, currency)?"
+            ]},
+            {"title": "Deliverable", "questions": [
+                "What deliverable do you expect (strategy document, priority map, implementation conditions)?",
+                "What review cadence do you plan (quarterly revision)?",
+                "Who is the owner of the strategy on your side?"
+            ]}
+        ]},
+
+        "5-3": {"sections": [
+            {"title": "Market & object", "questions": [
+                "Which market and geography should be researched?",
+                "Which product/service is being positioned, for which segments?",
+                "What is the purpose of the research (enter market, pricing, competitor response)?"
+            ]},
+            {"title": "Competitors", "questions": [
+                "Which competitors do you already know (names, sites)?",
+                "What do you want to know about each (pricing, assortment, strengths, marketing)?",
+                "Who do you consider direct vs indirect competitors?"
+            ]},
+            {"title": "Questions & data", "questions": [
+                "What specific questions must the research answer (market size, growth, price ranges, demand pockets)?",
+                "What internal data can you share (sales, client base) to enrich the analysis?",
+                "Are there purchased/industry reports you already have?"
+            ]},
+            {"title": "Deliverable", "questions": [
+                "What format do you expect (report, comparison tables, presentation)?",
+                "What depth and deadline apply?",
+                "Which language should the report be in?"
+            ]}
+        ]},
+
+        "5-4": {"sections": [
+            {"title": "Processes in scope", "questions": [
+                "Which processes should be analyzed (describe steps, participants, frequency)?",
+                "What volume passes through each process (clients, orders, documents per day)?",
+                "Where do you already see bottlenecks or delays?"
+            ]},
+            {"title": "Costs & quality", "questions": [
+                "What costs are attached to these processes (labor hours, materials, errors)?",
+                "Where do errors or rework occur most often?",
+                "Which tools/systems support the process today (or is it manual)?"
+            ]},
+            {"title": "Constraints & data", "questions" : [
+                "What must NOT be changed (contracts, equipment, key staff roles)?",
+                "What data/logs can you provide (timings, records, screenshots)?",
+                "Are staff interviews possible during working hours?"
+            ]},
+            {"title": "Deliverable", "questions": [
+                "What do you expect (bottleneck analysis, target process design, change plan with priorities)?",
+                "Which metrics will show improvement (cycle time, cost per client, error rate)?",
+                "Who implements changes on your side?"
+            ]}
+        ]},
+
+        "5-5": {"sections": [
+            {"title": "Offering & clients", "questions": [
+                "Describe your offering and its main advantages (why clients choose you).",
+                "Which client segments do you serve, and which are most profitable?",
+                "Who are your main competitors in each segment?"
+            ]},
+            {"title": "Sales & pricing", "questions": [
+                "Which sales channels do you use and how do they perform (direct, dealers, online, partners)?",
+                "What is your pricing model, and how do competitors price?",
+                "What margin structure do you have by product/category?"
+            ]},
+            {"title": "Goals & data", "questions": [
+                "What commercial goals do you set (revenue, share, average check, retention)?",
+                "What sales data can you share (CRM export, plan/actual)?",
+                "What marketing budget is available for the plan?"
+            ]},
+            {"title": "Deliverable", "questions": [
+                "What deliverable do you expect (sales development plan, channel strategy, pricing review)?",
+                "What horizon applies (quarter, year)?",
+                "Who owns implementation on your side?"
+            ]}
+        ]},
+
+        "5-6": {"sections": [
+            {"title": "Target markets", "questions": [
+                "Which countries/regions are you considering, and why?",
+                "Which product/service do you plan to offer there?",
+                "Do you have experience or clients in these markets already?"
+            ]},
+            {"title": "Market entry setup", "questions": [
+                "Which legal form is considered (representative office, subsidiary, distributor, e-commerce)?",
+                "What localization is required (language, currency, payments, certification)?",
+                "How will logistics/supply be organized?",
+                "What tax and legal questions do you already have?"
+            ]},
+            {"title": "Resources & constraints", "questions": [
+                "What budget is available for market entry (first 12 months)?",
+                "Do you have partners or contacts in these markets?",
+                "Which risks concern you most (currency, politics, compliance)?"
+            ]},
+            {"title": "Deliverable", "questions": [
+                "What deliverable do you expect (market entry memo, partner requirements, step plan)?",
+                "What horizon and decision deadline apply?",
+                "Who makes the final market entry decision?"
+            ]}
+        ]},
+
+        "5-7": {"sections": [
+            {"title": "Enterprise profile", "questions": [
+                "Describe the enterprise: size, structure, ownership, main business lines.",
+                "Summarize financial performance (revenue, margin, dynamics) - figures or ranges.",
+                "What strategic documents exist (development strategy, plans)? Provide if available."
+            ]},
+            {"title": "Development goals", "questions": [
+                "What development directions are considered (expansion, diversification, digitalization, export)?",
+                "What investment capacity is available for development?",
+                "Which constraints apply (staff, regulation, seasonality, infrastructure)?"
+            ]},
+            {"title": "Organization & data", "questions": [
+                "How are decisions made in the enterprise (owner, board, committee)?",
+                "What data can you provide (management reports, production stats)?",
+                "Which departments will participate in development projects?"
+            ]},
+            {"title": "Deliverable", "questions": [
+                "What deliverable do you expect (development plan with stages, resource plan, project portfolio)?",
+                "What horizon applies (1-3 years)?",
+                "Who steers the development program on your side?"
+            ]}
+        ]},
+
+        "6-1": {"sections": [
+            {"title": "Business idea", "questions": [
+                "Describe the business idea in 3-5 sentences: product/service, for whom, why it will be bought.",
+                "What is the current stage (idea, preparation, already operating)?",
+                "Where will the business operate (city, region, online)?"
+            ]},
+            {"title": "Market & product", "questions": [
+                "What do you know about demand and competitors? Any numbers or observations?",
+                "What products/services and prices are planned?",
+                "What differentiates you from existing players?"
+            ]},
+            {"title": "Resources & finances", "questions": [
+                "What investments are planned, and from which sources (own funds, credit, investor)?",
+                "What team and premises/equipment are planned?",
+                "If already operating: provide revenue/cost data for available months."
+            ]},
+            {"title": "Purpose & format", "questions": [
+                "For whom is the business plan (bank, investor, grant, internal use)?",
+                "What requirements does the recipient have (bank form, IRR/NPV, attachments)?",
+                "Which language and planning horizon are needed (1-3-5 years)?"
+            ]}
+        ]},
+
+        "6-2": {"sections": [
+            {"title": "Project & investment", "questions": [
+                "Describe the investment project (what is built/launched, where, capacity).",
+                "What investment amount is sought, and what is the planned use of funds (breakdown)?",
+                "Which financing structure is considered (equity/loan/mix, terms)?"
+            ]},
+            {"title": "Financial inputs", "questions": [
+                "What are the expected revenue drivers and prices (volume per month, price per unit)?",
+                "What operating costs are known (fixed and variable)?",
+                "What scenarios should be modeled (base / optimistic / pessimistic) and by which parameters?"
+            ]},
+            {"title": "Investor requirements", "questions": [
+                "What indicators does the investor require (IRR, NPV, payback period, DSCR)?",
+                "What are the exit expectations of the investor (dividends, buyout, sale of share)?",
+                "Are there collateral/guarantees considered?"
+            ]},
+            {"title": "Materials & format", "questions": [
+                "What materials exist (preliminary calculations, market research, technical data)? Provide them.",
+                "What format is needed (full business plan + financial model + presentation)?",
+                "Which language, and by when?"
+            ]}
+        ]},
+
+        "6-3": {"sections": [
+            {"title": "Object of analysis", "questions": [
+                "What is analyzed - a product, service, branch or the whole company?",
+                "What management question must profitability figures answer (keep or close, where margin leaks)?",
+                "What decisions depend on the results?"
+            ]},
+            {"title": "Data", "questions": [
+                "What financial data is available and for which period (P&L, cost breakdowns)? In which format (Excel export)?",
+                "How are costs allocated today (by product, by department)? Who knows the allocation logic?",
+                "Which revenue analytics exist (by product, by client)?"
+            ]},
+            {"title": "Method & granularity", "questions": [
+                "What granularity is needed (per product, per order, per month)?",
+                "Which allocation principles are acceptable for shared costs?",
+                "Should one-off/seasonal effects be separated from recurring results?"
+            ]},
+            {"title": "Deliverable", "questions": [
+                "What deliverable do you expect (profitability report, margin map, recommendations)?",
+                "Should the calculation become a repeatable template (monthly)?",
+                "Who checks and accepts the results?"
+            ]}
+        ]},
+
+        "6-4": {"sections": [
+            {"title": "Model logic", "questions": [
+                "Describe the business logic the model must reflect (how money is made: price, volume, churn, seasonality).",
+                "Which drivers and assumptions should be explicit and editable?",
+                "What granularity is needed (monthly/quarterly) and what horizon (1-3-5 years)?"
+            ]},
+            {"title": "Data & scenarios", "questions": [
+                "What historical data is available (months/years, format)?",
+                "Which scenarios must the model compare (base/optimistic/pessimistic, by demand, by price)?",
+                "What currency and inflation assumptions apply?"
+            ]},
+            {"title": "Financing & format", "questions": [
+                "Should debt/equity structure be modeled (loans, rates, schedules)?",
+                "In which tool should the model live (Excel, Google Sheets)?",
+                "Who will maintain the model later, and what Excel skill level do they have?"
+            ]},
+            {"title": "Deliverable", "questions": [
+                "What outputs must the model produce (P&L, cash flow, balance, unit economics, charts)?",
+                "Should actuals be loaded into the model regularly (integration with accounting)?",
+                "When is the first version needed?"
+            ]}
+        ]},
+
+        "6-5": {"sections": [
+            {"title": "Project & costs", "questions": [
+                "Describe the investment project (equipment, construction, IT system, opening a location).",
+                "What is the CAPEX breakdown (stages, amounts)?",
+                "What operating costs are expected after launch?"
+            ]},
+            {"title": "Returns", "questions": [
+                "What revenue growth or savings does the project bring, with what confidence?",
+                "What ramp-up is realistic (months to full capacity)?",
+                "Which discount rate / required payback applies (e.g. payback no longer than X years)?"
+            ]},
+            {"title": "Risks & scenarios", "questions": [
+                "Which risks can shift the payback (demand, prices, delays)?",
+                "What scenarios should be compared (base/pessimistic)?",
+                "Are there grants/subsidies or tax benefits affecting the calculation?"
+            ]},
+            {"title": "Deliverable", "questions": [
+                "What deliverable do you expect (payback calculation, sensitivity table, conclusion memo)?",
+                "Who reviews and approves the assumptions before final delivery?",
+                "When is the decision on the project expected?"
+            ]}
+        ]},
+
+        "6-6": {"sections": [
+            {"title": "Project concept", "questions": [
+                "Describe the project (what is built/organized, where, capacity/scale).",
+                "What technology or approach options should be compared?",
+                "What is the current stage of the idea (concept, site selected, preliminary agreements)?"
+            ]},
+            {"title": "Technical & market inputs", "questions": [
+                "What technical inputs exist (capacity, equipment, utilities, land)?",
+                "What evidence of demand exists (contracts, letters of intent, market data)?",
+                "What infrastructure constraints are known (power, water, transport access)?"
+            ]},
+            {"title": "Economics & legal", "questions": [
+                "What CAPEX/OPEX estimates exist or who provides them?",
+                "Which permits and legal constraints apply (licenses, environmental, zoning)?",
+                "What financing plan is considered (own/credit/grants)?"
+            ]},
+            {"title": "Deliverable", "questions": [
+                "What deliverable do you expect (feasibility study document, go/no-go recommendation)?",
+                "Which decision depends on the study, and when is it due?",
+                "Who provides missing technical data during the work?"
+            ]}
+        ]},
+
+        "6-7": {"sections": [
+            {"title": "Startup idea", "questions": [
+                "Describe the startup idea: problem, target user, solution.",
+                "What is the current stage (idea, prototype, first users, revenue)?",
+                "What traction exists (users, pilots, letters of intent, revenue)?"
+            ]},
+            {"title": "Market & monetization", "questions": [
+                "What do you know about market size and competitors/alternatives?",
+                "Which monetization models are considered (subscription, commission, ads, freemium)?",
+                "What pricing is planned or tested?"
+            ]},
+            {"title": "Hypotheses & team", "questions": [
+                "Which hypotheses must be validated first (demand, price, channel)?",
+                "What experiments are possible in the next 1-3 months?",
+                "Who is on the team, and which roles are missing?"
+            ]},
+            {"title": "Deliverable", "questions": [
+                "What deliverable do you expect (business model canvas, test plan, financial sketch, pitch)?",
+                "For whom is the deliverable (team, accelerator, investor)?",
+                "What is the deadline?"
+            ]}
+        ]},
+
+        "6-8": {"sections": [
+            {"title": "Product & audience", "questions": [
+                "For which product/service is the commercial concept developed?",
+                "Who is the target audience (segments, insights, pains)?",
+                "What price positioning is planned (economy/mid/premium)?"
+            ]},
+            {"title": "Positioning & channels", "questions": [
+                "What differentiates the offering from competitors?",
+                "Through which channels will it be sold (retail, online, dealers)?",
+                "Which competitors set the reference points in this niche?"
+            ]},
+            {"title": "Brand & testing", "questions": [
+                "Are there brand guidelines or restrictions to follow?",
+                "What budget exists for concept testing (focus groups, A/B, trial batches)?",
+                "Which markets/geography does the concept target?"
+            ]},
+            {"title": "Deliverable", "questions": [
+                "What deliverable do you expect (concept document, offer structure, test plan)?",
+                "What success metrics apply after launch (trial sales, conversion)?",
+                "Who approves the concept on your side?"
+            ]}
+        ]},
+
+        "7-1": {"sections": [
+            {"title": "Tasks & volume", "questions": [
+                "Which tasks should be delegated (calendar management, meeting organization, document preparation, travel booking, information monitoring)?",
+                "What volume is expected (hours per week, tasks per day)?",
+                "Which tasks are recurring vs one-off?"
+            ]},
+            {"title": "Tools & access", "questions": [
+                "Which tools do you use (Google Workspace, MS 365, Telegram, CRM)?",
+                "What access will be provided (accounts, delegation rights)?",
+                "Are there confidentiality rules for documents and correspondence?"
+            ]},
+            {"title": "Schedule & language", "questions": [
+                "In which hours and timezone should support be available?",
+                "Which languages are required for communication and documents?",
+                "Who is the main point of contact on your side?"
+            ]},
+            {"title": "Reporting & start", "questions": [
+                "What reporting do you expect (weekly summary of completed tasks)?",
+                "What is the desired start date and duration (1 month, ongoing)?",
+                "Which result would make you consider the support successful?"
+            ]}
+        ]},
+
+        "7-2": {"sections": [
+            {"title": "Project & status", "questions": [
+                "Describe the project: goal, scope, current status and progress to date.",
+                "Which milestones and deadlines are already agreed?",
+                "Is there a plan/schedule document available?"
+            ]},
+            {"title": "Participants", "questions": [
+                "Who participates (internal team, contractors), and who is responsible for what?",
+                "Which communication channels and tools are used (tracker, chat, meetings)?",
+                "Who resolves disputes and approves changes?"
+            ]},
+            {"title": "Coordination scope", "questions": [
+                "What coordination scope is needed (milestone tracking, meeting facilitation, document flow, contractor follow-up)?",
+                "What reporting do you expect (frequency, format)?",
+                "Which early-warning signals should be escalated immediately?"
+            ]},
+            {"title": "Timeline", "questions": [
+                "When does coordination start, and for how long?",
+                "What does successful coordination look like for you?",
+                "Who accepts the results at the end?"
+            ]}
+        ]},
+
+        "7-3": {"sections": [
+            {"title": "Documents & volume", "questions": [
+                "Which commercial documents are needed (offers, contracts, invoices, acts, specifications)?",
+                "What volume per month is expected?",
+                "Which languages are required for documents?"
+            ]},
+            {"title": "Templates & data", "questions": [
+                "Do you have templates, or should they be designed to match your brand? Provide samples.",
+                "From which sources is document data taken (CRM, price list, contract registry)?",
+                "What numbering/archiving rules apply?"
+            ]},
+            {"title": "Approval & signing", "questions": [
+                "Who reviews and signs each document type?",
+                "Is e-signature used (which provider)?",
+                "What rules apply to versions and edits during agreement?"
+            ]},
+            {"title": "Deliverable & start", "questions": [
+                "What is expected as the result (document set, reusable template pack, ongoing preparation)?",
+                "When should work start, and what is the first deliverable?",
+                "How will you measure quality (error-free documents, turnaround time)?"
+            ]}
+        ]},
+
+        "7-4": {"sections": [
+            {"title": "Investors & purpose", "questions": [
+                "Who is the audience (existing investors, new funds, board) and how many recipients?",
+                "What is the purpose (progress update, fundraising round, annual report)?",
+                "What confidentiality rules apply (NDA, distribution list)?"
+            ]},
+            {"title": "Content & data", "questions": [
+                "Which KPIs and facts must be highlighted (revenue, users, milestones, use of funds)?",
+                "From which sources does data come (management accounts, CRM, product analytics)? Who provides them?",
+                "What are the known weak spots that need careful wording?"
+            ]},
+            {"title": "Format & cadence", "questions": [
+                "What format is expected (presentation, memo, dashboard) and in which language?",
+                "What is the reporting frequency (monthly/quarterly) and deadline each cycle?",
+                "Are there template requirements from investors?"
+            ]},
+            {"title": "Workflow", "questions": [
+                "Who reviews drafts and approves final materials?",
+                "How are materials distributed (e-mail, data room)?",
+                "When should the first report be prepared?"
+            ]}
+        ]},
+
+        "7-5": {"sections": [
+            {"title": "Contractors & scope", "questions": [
+                "Which contractors participate, and what does each of them deliver?",
+                "Which contracts and payment terms are agreed (fixed price, stages, hourly)?",
+                "Are there dependencies between contractors (who waits for whom)?"
+            ]},
+            {"title": "Plan & control", "questions": [
+                "Is there a work plan with deadlines? Provide it or describe the milestones.",
+                "How is progress tracked today (reports, meetings, site visits)?",
+                "Which control points and acceptance procedures apply?"
+            ]},
+            {"title": "Communication & risks", "questions": [
+                "Through which channels do contractors communicate, and in which languages?",
+                "What risks are known (delays, quality, capacity)?",
+                "Who resolves conflicts and signs acceptance acts?"
+            ]},
+            {"title": "Deliverable", "questions": [
+                "What coordination scope do you expect (schedule tracking, meeting facilitation, document flow, payment milestones)?",
+                "What reporting do you want (weekly status, risks register)?",
+                "What is the coordination period?"
+            ]}
+        ]},
+
+        "7-6": {"sections": [
+            {"title": "Process to support", "questions": [
+                "Which operational process needs remote support (describe steps and participants)?",
+                "What volume does it have per day/week (documents, requests, operations)?",
+                "Which systems and tools are used in the process?"
+            ]},
+            {"title": "Service model", "questions": [
+                "In which hours and timezone must support be available?",
+                "What response/turnaround times apply?",
+                "Which communication channel is used for tasks (e-mail, chat, task tracker)?"
+            ]},
+            {"title": "Roles & handoffs", "questions": [
+                "Who performs which steps (your staff vs us)?",
+                "Where are handoff points, and how are they documented?",
+                "Who handles exceptions and escalations?"
+            ]},
+            {"title": "Quality & start", "questions": [
+                "Which KPIs show success (turnaround time, error rate)?",
+                "How will instructions/checklists be maintained?",
+                "When does support start, and what is the trial period?"
+            ]}
+        ]},
+
+        "7-7": {"sections": [
+            {"title": "Projects to monitor", "questions": [
+                "Which project(s) must be monitored (name, goal, key dates)?",
+                "What planning documents exist (Gantt chart, tracker, plan spreadsheet)? Provide them.",
+                "Who executes the project day-to-day?"
+            ]},
+            {"title": "Monitoring dimensions", "questions": [
+                "Which dimensions must be monitored (deadlines, budget, scope changes, risks, quality)?",
+                "What counts as a deviation requiring an alert (deadline slip over N days, budget overrun over N%)?",
+                "Which data sources reflect progress (timesheets, expense reports, meeting notes)?"
+            ]},
+            {"title": "Reporting", "questions": [
+                "What reporting frequency and format do you need (weekly status, monthly dashboard)?",
+                "Who receives reports, and in which language?",
+                "Should reports include recommendations, or facts only?"
+            ]},
+            {"title": "Period & access", "questions": [
+                "What is the monitoring period (project start to end)?",
+                "What access will be provided (project tracker, participants for interviews)?",
+                "Who accepts monitoring results and decides on interventions?"
+            ]}
+        ]}
+    }
+}

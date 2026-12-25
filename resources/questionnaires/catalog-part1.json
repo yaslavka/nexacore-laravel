@@ -1,0 +1,701 @@
+{
+    "_comment": "Per-service configuration questionnaires. Every paid service ships with a ZIP archive containing this PDF questionnaire: the questions the client must answer so the NexaCore team can configure/provision exactly the service that was paid for. Keys are service ids from database/seeders/data/catalog.json.",
+
+    "services": {
+
+        "1-1": {"sections": [
+            {"title": "Current situation & goals", "questions": [
+                "Do you have an existing website now? If yes, give the URL and briefly list what you like and dislike about it.",
+                "What is the main goal of the website (e.g. generate requests, present the company, recruit staff, support existing clients)?",
+                "Who is the target audience (segments, geography, languages they speak)?",
+                "Name 2-3 competitor or reference websites you like and say what exactly you like about them."
+            ]},
+            {"title": "Structure & content", "questions": [
+                "List the pages the website needs (e.g. Home, About, Services, Portfolio, Blog, Contacts) - attach a draft structure if you have one.",
+                "Which languages should the site support (e.g. EN / RU / KY / TR)? Which is the primary one?",
+                "Do you have ready texts, photos and logo, or should we prepare copywriting, photography and design from scratch?",
+                "How many services/products will be presented, and how often will content change?"
+            ]},
+            {"title": "Design & branding", "questions": [
+                "Do you have a brand book (logo, colors, fonts)? Attach files if available.",
+                "Preferred visual style (minimal / corporate / bright / dark) and any layouts you want to follow?",
+                "Is mobile version a priority, and which devices do your clients mostly use?"
+            ]},
+            {"title": "Functionality & integrations", "questions": [
+                "What interactive elements are required (contact forms, callback widget, online chat, map, news/blog, gallery, calculator)?",
+                "Should the site connect to external services - analytics (Google/Yandex), CRM, WhatsApp/Telegram, newsletter, social feeds? List them.",
+                "Do you need an admin panel to edit texts and images yourself? Who will maintain the site?"
+            ]},
+            {"title": "Technical & launch", "questions": [
+                "Do you have hosting and a domain already? Provide access details or ask us to arrange them.",
+                "Are there any deadlines or an event the site must be ready for?",
+                "How will you measure that the website is successful (number of requests, calls, visits)?"
+            ]}
+        ]},
+
+        "1-2": {"sections": [
+            {"title": "Product concept", "questions": [
+                "Describe the portal/application idea in 3-5 sentences: what problem it solves and for whom.",
+                "List the user roles (e.g. guest, client, manager, administrator) and what each of them can do.",
+                "Describe 2-3 key user journeys step by step (e.g. registration - order - payment - notification)."
+            ]},
+            {"title": "Features & scope", "questions": [
+                "List the features required for the first version (MVP) and mark which are must-have vs nice-to-have.",
+                "Which modules are needed out of the box (profiles, search, filters, chat, notifications, file uploads, ratings, billing)?",
+                "What volume do you expect at launch and in a year (users, records, concurrent sessions)?"
+            ]},
+            {"title": "Accounts, data & integrations", "questions": [
+                "How do users register and log in (e-mail, phone + SMS code, social networks, SSO/corporate accounts)?",
+                "Is there data to migrate from an existing system (Excel, old database)? Estimate volume and format.",
+                "Which integrations are required (payment gateways, maps, SMS/e-mail providers, accounting/1C, government services)?"
+            ]},
+            {"title": "Technical requirements", "questions": [
+                "Do you have a preferred technology stack or an existing infrastructure the product must fit into?",
+                "Where should it be hosted (our cloud, your servers, specific provider)? Who administers it?",
+                "Are there security or compliance requirements (personal data law, internal security policy, audit)?"
+            ]},
+            {"title": "Management & acceptance", "questions": [
+                "Who on your side will be the decision maker and accept the work at each stage?",
+                "What are the target dates and key deadlines?",
+                "How will you measure success after launch (activity, orders processed, time saved)?"
+            ]}
+        ]},
+
+        "1-3" : {"sections": [
+            {"title": "Platforms & audience", "questions": [
+                "Which platforms do you need - iOS, Android, or both? Any minimum OS versions to support?",
+                "Describe the target users of the app (age, geography, devices they use).",
+                "Do you need a tablet/iPad layout as well?"
+            ]},
+            {"title": "Features & experience", "questions": [
+                "List the screens and features required for the first release, marking must-have vs later versions.",
+                "How do users sign in (phone + SMS, e-mail, Apple/Google sign-in, social networks, guest mode)?",
+                "Is monetization planned (in-app purchases, subscriptions, ads)? Describe the model.",
+                "Do you need push notifications, offline mode, camera/GPS/geolocation features - which exactly?"
+            ]},
+            {"title": "Backend & content", "questions": [
+                "Is there an existing backend/API, or do we design and build it? Provide documentation if it exists.",
+                "What content will the app show, and who will manage it (admin panel needed)?",
+                "Is there data to migrate (users, orders) from an existing app or service?"
+            ]},
+            {"title": "Publishing & accounts", "questions": [
+                "Do you have Apple Developer and Google Play developer accounts? Provide details or ask us to register them.",
+                "Under whose brand will the app be published (company name, app name, icons)?",
+                "Are there store-specific requirements we must respect (corporate distribution, regional restrictions)?"
+            ]},
+            {"title": "Analytics & maintenance", "questions": [
+                "Which analytics do you need in the app (events, funnels, crashes - AppMetrica/Firebase/other)?",
+                "Who will maintain the app after release, and how often do you plan updates?",
+                "How will you measure success (installs, active users, purchases in app)?"
+            ]}
+        ]},
+
+        "1-4": {"sections": [
+            {"title": "Sales process", "questions": [
+                "Describe your sales process from first contact to closed deal - list the pipeline stages as you call them.",
+                "How many deals/leads per month does the team process today?",
+                "Which channels bring leads in (website forms, calls, messengers, walk-ins, marketplaces)?"
+            ]},
+            {"title": "Team & roles", "questions": [
+                "How many people will work in the CRM and in which roles (managers, supervisor, marketer, accountant)?",
+                "What access rules do you need (who sees whose deals, who can delete/export)?",
+                "Do managers work in parallel on the same client, or is ownership strict?"
+            ]},
+            {"title": "Data migration", "questions": [
+                "Where is client/deal data kept now (Excel, notebook, another CRM)? Estimate volume and attach a sample.",
+                "Which fields must be preserved for each client/deal? Mark required ones.",
+                "Is there duplicate/deal history that must be merged or kept as archive?"
+            ]},
+            {"title": "Integrations & automation", "questions" : [
+                "Which telephony/messengers must be connected (calls, WhatsApp, Telegram, Instagram)?",
+                "Should website forms and ad campaigns create leads automatically? List the sources.",
+                "Do you need integration with accounting (1C), e-invoicing, warehouse or bank feeds?",
+                "Which routine actions should be automated (task assignment, reminders, status changes, invoices)?"
+            ]},
+            {"title": "Reports & go-live", "questions": [
+                "Which reports and KPIs do you want to see (funnel conversion, manager performance, revenue forecast)?",
+                "Cloud or on-premise deployment? Any restriction on data location?",
+                "When do you want the CRM live, and who needs training sessions?"
+            ]}
+        ]},
+
+        "1-5": {"sections": [
+            {"title": "Scope of business areas", "questions": [
+                "Which company areas must the ERP cover (finance, inventory, purchasing, production, HR, projects)? List them in priority order.",
+                "Describe the 3-5 most critical processes the system must support end-to-end.",
+                "Which departments and how many users will work in the system (per role)?"
+            ]},
+            {"title": "Documents & operations", "questions": [
+                "List the key documents the system must generate (orders, invoices, acts, waybills, payroll sheets).",
+                "What approval workflows exist today (who approves purchases, payments, documents)?",
+                "Which legal/reporting forms must be supported (tax reports of the Kyrgyz Republic, internal management reports)?"
+            ]},
+            {"title": "Integrations & migration", "questions": [
+                "Which existing systems must be integrated (accounting/1C, bank client, warehouse software, website)?",
+                "What data will be migrated (nomenclature, counterparties, balances, history)? Estimate volume and quality.",
+                "Are there reference data standards already (chart of accounts, article codes) we must follow?"
+            ]},
+            {"title": "Infrastructure & security", "questions": [
+                "Where should the system be hosted (your servers, our cloud)? Describe available hardware and network.",
+                "Which access and security rules are required (roles, audit log, backup policy)?",
+                "Are there branches/warehouses working remotely that need access?"
+            ]},
+            {"title": "Rollout & support", "questions": [
+                "Preferred rollout approach - big bang or module by module? Any hard deadline (e.g. fiscal year start)?",
+                "Who will be the system administrator on your side, and what training is needed?",
+                "How will you measure that the ERP implementation succeeded (time saved, report speed, error reduction)?"
+            ]}
+        ]},
+
+        "1-6": {"sections": [
+            {"title": "Accounting scope", "questions": [
+                "What must the software account for - financial accounting, tax reporting, management reporting, or a combination?",
+                "Which legislation must be supported (Kyrgyz Republic, international standards, other)?",
+                "List the report forms you need regularly (balance, P&L, cash flow, VAT/e-invoice reports, internal reports)."
+            ]},
+            {"title": "Operations & volume", "questions": [
+                "How many transactions/documents per month (sales, purchases, payments)?",
+                "Which banks do you work with, and do you need automatic bank statement import?",
+                "Do you need multi-currency accounting? List currencies."
+            ]},
+            {"title": "Migration & integration", "questions": [
+                "What software do you use now, and what data must be migrated (balances, counterparties, open documents)?",
+                "Should the software integrate with other systems (ERP, warehouse, bank, tax e-invoicing service)?",
+                "Who prepares opening balances and verifies migration results on your side?"
+            ]},
+            {"title": "Users & controls", "questions": [
+                "How many accountants will work in the system and with which roles?",
+                "What controls do you need (document approval, edit restrictions after period close, audit trail)?",
+                "Where should it be hosted (your office server, cloud), and what backup rules do you require?"
+            ]}
+        ]},
+
+        "1-7": {"sections": [
+            {"title": "Warehouse profile", "questions": [
+                "Describe your warehouse(s): size, number of zones/rows/racks, temperature zones if any.",
+                "How many SKUs do you keep, and what is the daily throughput (receipts, shipments, orders)?",
+                "Do you have several warehouses or branches that must work in one system?"
+            ]},
+            {"title": "Processes", "questions": [
+                "Describe the receiving process (who accepts, how goods are counted and put away).",
+                "Describe picking and shipping: order picking method (by order/wave/batch), packing, handover to courier.",
+                "How do you handle returns, defects and write-offs today?",
+                "Which stock methods do you apply (FIFO/LIFO, batches, expiry dates, serial numbers)?"
+            ]},
+            {"title": "Equipment & labeling", "questions": [
+                "Where should the system print picking lists, labels, waybills - in which format?",
+                "Do you need barcode labeling of goods and cells? Which barcode standards (EAN-13, Code128)?",
+                "What equipment is available or planned (barcode scanners, label printers, RF terminals, scales)?"
+            ]},
+            {"title": "Integrations", "questions": [
+                "Which systems must the WMS connect to (online store, accounting/1C, courier services, ERP)?",
+                "Do you need real-time stock sync with marketplaces or your website?"
+            ]},
+            {"title": "Team & metrics", "questions": [
+                "How many warehouse staff will use the system, and in which roles (storekeeper, picker, manager)?",
+                "Which metrics matter to you (picking speed, stock accuracy, shrinkage)?",
+                "Any deadline for go-live and planned inventory date for migration?"
+            ]}
+        ]},
+
+        "1-8": {"sections": [
+            {"title": "Business & catalog", "questions": [
+                "What do clients order through the platform (food, goods, services)? Give examples of positions.",
+                "How many items/positions will the catalog contain, and who will maintain it?",
+                "Do you have categories, modifiers/options (size, add-ons) and prices ready in any format?"
+            ]},
+            {"title": "Ordering flow", "questions": [
+                "Describe the ideal order flow: catalog - cart - checkout - confirmation. Any special steps?",
+                "Do clients order for delivery, pickup, or both? What delivery zones and fees apply?",
+                "Do clients need accounts, or is guest checkout allowed? Repeat-order history needed?",
+                "Which payment methods must be supported (online card, cash on delivery, invoice for companies)?"
+            ]},
+            {"title": "Operations & notifications", "questions": [
+                "Who receives and processes orders (operators, kitchen/warehouse), and on which devices?",
+                "Which notifications are required (SMS, e-mail, WhatsApp/Telegram) and at which steps?",
+                "Do you need order status tracking for the client (preparing, on the way)?"
+            ]},
+            {"title": "Promotions & integrations", "questions": [
+                "What promotions are planned (discounts, promo codes, loyalty points, free delivery thresholds)?",
+                "Which systems must be integrated (accounting/1C, POS/cash register, courier service, analytics)?",
+                "Expected order volume per day at launch and in a year?"
+            ]}
+        ]},
+
+        "1-9": {"sections": [
+            {"title": "Existing product", "questions": [
+                "Describe the existing software: purpose, technology stack, age, who developed it.",
+                "Is source code and documentation available? In what condition (repository, access)?",
+                "Which parts work well and must not be touched, and which cause problems?"
+            ]},
+            {"title": "Goals of modernization", "questions": [
+                "What are the main pain points (slow performance, outdated UI, missing features, unsupported platform)?",
+                "What is the target outcome - interface refresh, architecture rework, platform migration, new features? Prioritize.",
+                "Are there new business requirements that triggered modernization?"
+            ]},
+            {"title": "Constraints", "questions": [
+                "Can the system be stopped for maintenance windows, or must it operate 24/7 during migration?",
+                "Which integrations and data must be preserved exactly as they are?",
+                "Are there users who cannot tolerate interface changes without training?"
+            ]},
+            {"title": "Data & rollout", "questions": [
+                "How much data must be migrated or transformed? Describe formats and quality.",
+                "Preferred rollout - all at once or module by module? Define acceptance criteria for each stage.",
+                "Who tests the modernized system on your side?"
+            ]}
+        ]},
+
+        "1-10": {"sections": [
+            {"title": "Scope of support", "questions": [
+                "Which product/system requires support (name, version, technology stack)?",
+                "What is in scope: bug fixes, minor enhancements, monitoring, server maintenance, user helpdesk? Prioritize.",
+                "What is explicitly OUT of scope (new modules, design changes)?"
+            ]},
+            {"title": "SLA & hours", "questions": [
+                "Which support hours do you need (business days 9-18, extended, 24/7)? Timezone?",
+                "What response and resolution times do you require for priority levels (critical/high/normal/low)?",
+                "Which maintenance windows are acceptable for planned work?"
+            ]},
+            {"title" : "Workload & channels", "questions": [
+                "Expected request volume per month, and how it is distributed by type?",
+                "Which channels should users use to submit requests (e-mail, chat, portal, phone)?",
+                "Who on your side registers requests and confirms resolution?"
+            ]},
+            {"title": "Knowledge & reporting", "questions": [
+                "Is system documentation available? Who keeps it up to date?",
+                "Which reports do you need (monthly summary, SLA compliance, open items)?",
+                "Who are the escalation contacts on both sides?"
+            ]}
+        ]},
+
+        "2-1": {"sections": [
+            {"title": "Product & plan", "questions": [
+                "Which SaaS product(s) do you subscribe to or plan to use (CRM, ERP, e-mail, project management, storage)? Name them.",
+                "Which subscription plan do you prefer (basic/standard/premium) and billing period (monthly/yearly)?",
+                "Do you want to start with a trial first? For how long?"
+            ]},
+            {"title": "Users & volume", "questions": [
+                "How many user accounts (seats) do you need now, and how many in a year?",
+                "Which data volume do you expect per month (GB of storage, e-mail traffic, records)?",
+                "Who will be the administrator of the service on your side?"
+            ]},
+            {"title": "Features & configuration", "questions": [
+                "Which modules/features must be enabled (e.g. in CRM: telephony, marketing, warehouse; in mail: domains, groups)?",
+                "Do you need custom branding, a custom domain, or a white-label setup?",
+                "What security settings do you require (two-factor authentication, password policy, IP restrictions, SSO)?"
+            ]},
+            {"title": "Integrations & migration", "questions": [
+                "Which existing systems must the SaaS connect to (website, telephony, accounting/1C, messengers)?",
+                "Is there data to migrate (clients, mail archives, tasks)? Estimate volume and format.",
+                "Do you need API access for your developers?"
+            ]},
+            {"title": "Onboarding", "questions": [
+                "Do you need training sessions for users and administrators?",
+                "When should the service be ready for work?",
+                "How will you measure that the subscription pays off (time saved, deals processed)?"
+            ]}
+        ]},
+
+        "2-2": {"sections": [
+            {"title": "Processes to automate", "questions": [
+                "List the processes you want to automate, in priority order (e.g. invoice issuing, request routing, report collecting).",
+                "Describe one key process step by step today: who does what, in which systems, how long it takes.",
+                "What volume does each process have per day/week (documents, requests, operations)?"
+            ]},
+            {"title": "Systems & data", "questions": [
+                "Which systems are involved in each process (e-mail, Excel, 1C, CRM, messengers, websites)?",
+                "What data enters the process and in which format (files, forms, messages)?",
+                "Where should results be stored or sent (system, folder, responsible person)?"
+            ]},
+            {"title": "Rules & exceptions", "questions": [
+                "Which rules should the automation follow (conditions, thresholds, schedules)?",
+                "How should exceptions be handled (unclear data, missing values) - skip, queue for human, notify someone?",
+                "Who approves results if approval is needed, and through which channel?"
+            ]},
+            {"title": "Effect & rollout", "questions": [
+                "What do you expect from automation (hours saved, fewer errors, faster processing)? Give target numbers.",
+                "Are there deadlines or events the automation must be ready for?",
+                "Who tests and accepts the automation on your side?"
+            ]}
+        ]},
+
+        "2-3": {"sections": [
+            {"title": "System & edition", "questions": [
+                "Which enterprise system must be configured (1C, Bitrix24, SAP, Odoo, other)? Version and edition.",
+                "Is it a fresh installation or reconfiguration of a working system?",
+                "Who owns licences and administrator access on your side?"
+            ]},
+            {"title": "Modules & processes", "questions": [
+                "Which modules must be configured (sales, purchases, inventory, payroll, projects)? Prioritize.",
+                "Describe the key processes the configuration must support (documents, approvals, postings).",
+                "Which reports and printed forms must be set up?"
+            ]},
+            {"title": "Users & roles", "questions": [
+                "How many users will work in the system, per role and department?",
+                "Which access restrictions are required (by department, by document type, by amount)?",
+                "Who will administer the system after configuration?"
+            ]},
+            {"title": "Data & integrations", "questions": [
+                "What reference data must be loaded (nomenclature, counterparties, prices, opening balances)? Volume and format.",
+                "Which integrations must be configured (bank, e-invoicing, website, warehouse equipment)?",
+                "Is there historical data to keep accessible?"
+            ]},
+            {"title": "Training & go-live", "questions": [
+                "When should the configured system go live? Any hard date?",
+                "Which user groups need training and in what format?",
+                "How will you verify configuration completeness at acceptance?"
+            ]}
+        ]},
+
+        "2-4": {"sections": [
+            {"title": "Datasets", "questions": [
+                "What data do you need to store and process (documents, transactions, sensor data, client bases)?",
+                "Where does the data come from (systems, files, devices) and in which formats?",
+                "What is the current volume, and how fast does it grow per month?"
+            ]},
+            {"title": "Processing tasks", "questions": [
+                "What processing is required (validation, aggregation, enrichment, joining sources, scheduled calculations)?",
+                "How often must processing take place (real-time, hourly, daily, monthly)?",
+                "What are the outputs (reports, updated database, files, feeds for other systems)?"
+            ]},
+            {"title": "Storage & access", "questions": [
+                "Where should data live (our cloud, your servers, specific region)? Any restriction on data location?",
+                "Who needs access, to which parts, and with which rights (read/write/admin)?",
+                "What retention policy applies (keep N years, archive, delete)? Backup requirements?"
+            ]},
+            {"title": "Compliance & performance", "questions": [
+                "Does the data include personal or sensitive data? Which legal requirements apply?",
+                "What performance do you expect (query speed, processing window)?",
+                "Who consumes the results (BI dashboards, applications, accountants)?"
+            ]}
+        ]},
+
+        "2-5": {"sections": [
+            {"title": "Systems to connect", "questions": [
+                "Which systems must exchange data (source and target)? List each pair, e.g. website-to-CRM, CRM-to-1C.",
+                "For each external system: is an API available (documentation link, keys, sandbox)?",
+                "Who administers the other system and can grant access on their side?"
+            ]},
+            {"title": "Data & logic", "questions": [
+                "Which data objects flow between systems (orders, clients, stock, payments) and in which direction?",
+                "Should exchange be real-time (on event) or scheduled (e.g. every hour/night)?",
+                "What volume is expected (messages/records per day, peak hours)?"
+            ]},
+            {"title": "Reliability & security", "questions": [
+                "How should errors be handled (retry, queue, notify whom)? What is unacceptable to lose?",
+                "Which authentication methods do the APIs use (keys, OAuth, certificates)?",
+                "Are there security requirements (IP allowlist, encryption, personal data rules)?"
+            ]},
+            {"title": "Testing & acceptance", "questions": [
+                "Is a test environment available on both sides for integration testing?",
+                "How will you verify correctness of exchange (control samples, reconciliation reports)?",
+                "When must the integration be live, and what happens if it is delayed (manual process fallback)?"
+            ]}
+        ]},
+
+        "2-6": {"sections": [
+            {"title": "Metrics", "questions": [
+                "List the key metrics/KPIs you want to see (e.g. revenue, orders, conversion, stock, response time).",
+                "How is each metric calculated today, and where does its data live?",
+                "Which comparisons matter (vs yesterday, vs last month, vs plan, by branch)?"
+            ]},
+            {"title": "Data sources", "questions": [
+                "Which systems hold the source data (1C, CRM, website, spreadsheets)? Access available?",
+                "Is historical data available, and for which period?",
+                "Are there known data quality issues (duplicates, missing values)?"
+            ]},
+            {"title": "Presentation", "questions": [
+                "Who will use the dashboards (director, department heads) and on which devices (PC, phone, TV panel)?",
+                "How often should data update (real-time, daily)?",
+                "Show a sketch or example of a dashboard you like, if possible.",
+                "Do you need alerts (e.g. metric below threshold - e-mail/Telegram)?"
+            ]},
+            {"title": "Access & rollout", "questions": [
+                "Who may see which dashboards (access matrix)?",
+                "When is the first version needed, and which metrics go first?",
+                "Who validates that figures are correct before general rollout?"
+            ]}
+        ]},
+
+        "2-7": {"sections": [
+            {"title": "Documents & routes", "questions": [
+                "Which document types must circulate in the system (contracts, invoices, acts, HR documents, internal orders)?",
+                "Describe the approval route for one typical document: who creates, who agrees, who signs.",
+                "How many documents of each type pass per month?"
+            ]},
+            {"title": "E-signature & legality", "questions": [
+                "Do you need legally valid e-signature (Kyrgyz e-document operators)? Which one do you use or plan?",
+                "Must documents be signed by several people in sequence?",
+                "Are there counterparties already working with e-documents?"
+            ]},
+            {"title": "Templates & archive", "questions": [
+                "Do you have document templates, or should they be designed? Provide samples.",
+                "What storage rules apply (structure, versioning, retention periods, search fields)?",
+                "Is there a paper archive to digitize? Estimate volume."
+            ]},
+            {"title": "Integrations & users", "questions": [
+                "Which systems must be integrated (1C, e-mail, e-document operator, ERP)?",
+                "How many employees will work with documents, and which roles exist (author, approver, archivist)?",
+                "What reports do you need (documents in progress, overdue approvals, volumes by type)?"
+            ]}
+        ]},
+
+        "2-8": {"sections": [
+            {"title": "IT environment", "questions": [
+                "Describe your IT environment: number of computers, servers, network equipment, cloud services.",
+                "Which systems are in support scope (Windows workstations, 1C, network, printers, e-mail)?",
+                "How many employees use these systems, and in which locations (offices, remote)?"
+            ]},
+            {"title": "Support model", "questions": [
+                "Which support hours do you need (business hours, extended, weekends)?",
+                "What response time do you expect for typical issues vs critical outages?",
+                "Which communication channels are preferred (phone, Telegram, e-mail, ticket portal)?"
+            ]},
+            {"title": "Typical issues & access", "questions": [
+                "List the most frequent issues today (slow PC, printer, network, software errors).",
+                "How will remote access be arranged (RDP, remote-control tools, VPN)? Who approves access?",
+                "Are there restrictions on what we may change without asking (policies, security)?"
+            ]},
+            {"title": "Preventive work & reporting", "questions": [
+                "Do you need preventive maintenance (updates, checks) and on which schedule?",
+                "What inventory documentation do you expect (asset list, network scheme)?",
+                "Which monthly reports do you want (requests summary, downtime, recommendations)?"
+            ]}
+        ]},
+
+        "3-1": {"sections": [
+            {"title": "Purpose & scenarios", "questions": [
+                "What should the chatbot do (answer FAQ, qualify leads, take orders, book appointments, support clients)?",
+                "List 10-20 typical questions it must answer correctly.",
+                "Which questions must it refuse or redirect to a human?"
+            ]},
+            {"title": "Channel & audience", "questions": [
+                "Where will the bot work (website widget, Telegram, WhatsApp, Instagram, Facebook)? List in priority.",
+                "Who talks to the bot (clients, partners, internal staff) and how many conversations per day do you expect?",
+                "Which languages must the bot speak (EN/RU/KY/TR)?"
+            ]},
+            {"title": "Knowledge & tone", "questions": [
+                "What materials will the bot learn from (site pages, price lists, PDF docs, knowledge base)? Provide them.",
+                "Who will keep the materials up to date, and how often do they change?",
+                "Describe the desired tone (formal, friendly, with emojis?) and greeting/behavior rules."
+            ]},
+            {"title": "Escalation & integrations", "questions": [
+                "When should the bot pass the dialog to a human, and where (manager in CRM, WhatsApp, phone)?",
+                "Should the bot connect to business systems (CRM, order status, booking)? Which ones?",
+                "Do you need to collect user contacts during the dialog (lead capture form)?"
+            ]},
+            {"title": "Quality control", "questions": [
+                "How will you control answer quality (review of dialogs, test question set)?",
+                "Which metrics matter (share of answered questions, escalation rate, CSAT)?",
+                "When should the pilot version be ready for evaluation?"
+            ]}
+        ]},
+
+        "3-2": {"sections": [
+            {"title": "Tasks to delegate", "questions": [
+                "List the tasks you want the assistant to handle (scheduling meetings, e-mail drafting, information search, reminders, document summarizing).",
+                "For each task: what is the input, what is the expected output?",
+                "Which tasks are highest priority for the first version?"
+            ]},
+            {"title": "Systems & access", "questions": [
+                "Which services must the assistant work with (Google/Outlook calendar, mailbox, documents drive, CRM)?",
+                "Who grants access to these systems, and which operations are allowed (read only / create / modify)?",
+                "Are there systems or data the assistant must NEVER access?"
+            ]},
+            {"title": "Interaction style", "questions": [
+                "How will users communicate with the assistant (Telegram bot, web chat, voice)?",
+                "Which languages should it understand and answer in?",
+                "Should it act proactively (morning digest, reminders) or only on request?"
+            ]},
+            {"title": "Limits & control", "questions": [
+                "What actions require human confirmation before they are performed (sending e-mail, deleting, payments)?",
+                "Which working hours and response speed do you expect?",
+                "How will you measure usefulness (time saved, tasks completed)?"
+            ]}
+        ]},
+
+        "3-3": {"sections": [
+            {"title": "Current support process", "questions": [
+                "How many requests per month does your support receive, and through which channels?",
+                "What categories do requests fall into today? Give examples of typical requests.",
+                "Which helpdesk/CRM is used now, and what pains exist (slow replies, wrong categorization)?"
+            ]},
+            {"title": "Automation scope", "questions": [
+                "What exactly should be automated: request categorization, priority detection, draft response, FAQ answers, routing to departments?",
+                "Should drafts be sent automatically or approved by an agent first?",
+                "Which requests must always go to a human immediately (complaints, refunds)?"
+            ]},
+            {"title": "Knowledge & languages", "questions": [
+                "Is there a knowledge base or response templates? How good are they (attach samples)?",
+                "Which languages do clients write in (EN/RU/KY/TR)?",
+                "How often do products/prices change so answers become outdated?"
+            ]},
+            {"title": "Quality & metrics", "questions": [
+                "What quality rules apply (tone, mandatory info in every reply, no promises without manager)?",
+                "Which KPIs do you expect to improve (response time, first-line resolution share)?",
+                "How will agents give feedback on wrong AI answers?"
+            ]}
+        ]},
+
+        "3-4": {"sections": [
+            {"title": "Documents", "questions": [
+                "Which document types must be processed (invoices, contracts, acts, passports, forms)? Attach 3-5 samples of each.",
+                "How many documents arrive per day/month, and is volume stable or seasonal?",
+                "In which formats do they arrive (PDF, scans, photos, e-mail attachments)?"
+            ]},
+            {"title": "Extraction & validation", "questions": [
+                "List the fields to extract from each document type (number, date, amounts, counterparties, table rows).",
+                "What accuracy do you require, and should low-confidence fields be checked by a human?",
+                "Who validates and corrects extracted data on your side?"
+            ]},
+            {"title": "Output & destination", "questions" : [
+                "In which format should results be delivered (Excel, JSON, directly into 1C/ERP)?",
+                "Which system receives the processed data, and who is the contact for its API?",
+                "Should original files be archived, and for how long?"
+            ]},
+            {"title": "Rules & compliance", "questions": [
+                "Which languages are the documents in?",
+                "Does the data contain personal/sensitive information? What legal constraints apply to storage?",
+                "How should unreadable or unusual documents be handled (reject queue, manual entry)?"
+            ]}
+        ]},
+
+        "3-5": {"sections": [
+            {"title": "Business questions", "questions": [
+                "Which business questions should the analysis answer (why margins fall, which products grow, where costs rise)?",
+                "What decisions will be made based on the results?",
+                "What time horizon should the analysis cover (last year, last 3 years)?"
+            ]},
+            {"title": "Data", "questions": [
+                "Which data sources are available (1C, CRM, bank statements, spreadsheets, marketing stats)?",
+                "Attach samples or exports: what columns, what period, what volume?",
+                "Who owns each dataset and can answer questions about it?"
+            ]},
+            {"title": "Method & deliverables", "questions": [
+                "Which breakdowns matter (by product, branch, manager, month, client segment)?",
+                "What deliverable do you expect (report with findings, Excel model, dashboard, presentation)?",
+                "How often should the analysis repeat (one-off, monthly, quarterly)?"
+            ]},
+            {"title": "Validation", "questions": [
+                "Who on your side will check findings against reality before decisions?",
+                "Are there known data quirks we must account for (stocktake periods, one-off deals)?",
+                "Which tools are acceptable for processing (Excel, BI, Python)? Any data residency limits?"
+            ]}
+        ]},
+
+        "3-6": {"sections": [
+            {"title": "Sales & marketing context", "questions": [
+                "Describe your sales process and current marketing channels with rough performance numbers.",
+                "Which products/services have priority for promotion?",
+                "Who are your best clients (segments, examples)?"
+            ]},
+            {"title": "AI tasks", "questions": [
+                "Which tasks should AI handle (lead qualification, follow-up e-mails, ad copy, social posts, product descriptions, pricing hints)?",
+                "For each task: input data available and expected output format.",
+                "Which outputs require human approval before use?"
+            ]},
+            {"title": "Brand & content rules", "questions": [
+                "Describe your brand voice (formal/friendly, words to use and avoid) and attach brand guidelines if any.",
+                "Provide 3-5 examples of your best past materials (e-mails, posts, ads).",
+                "Which languages are required (EN/RU/KY/TR)?"
+            ]},
+            {"title": "Systems & metrics", "questions": [
+                "Which systems should AI work with (CRM, mailing service, social networks)? Access available?",
+                "How will results be measured (reply rate, leads, content output per week)?",
+                "What volume do you expect (drafts per day/week)?"
+            ]}
+        ]},
+
+        "3-7": {"sections": [
+            {"title": "Search scope", "questions": [
+                "Where should search work (corporate website, document portal, intranet, online store)?",
+                "What content will be searched (pages, PDF/Word documents, product cards, tickets)? Estimate volume.",
+                "Which languages is the content in, and which languages will users search in?"
+            ]},
+            {"title": "Users & permissions", "questions": [
+                "Who will use search (clients, employees) and how many per day?",
+                "Are there documents with restricted access that must appear only to authorized users?",
+                "Should results respect department/role boundaries?"
+            ]},
+            {"title": "Behavior & features", "questions": [
+                "What search features are required (filters, facets, synonyms, typo tolerance, autocomplete, snippets)?",
+                "Describe what a good result looks like with 2-3 example queries and expected top results.",
+                "Should the search answer questions directly (AI summary) or only list documents?"
+            ]},
+            {"title": "Freshness & integration", "questions": [
+                "How often does content change, and how fast must updates appear in search?",
+                "Where should the search box be embedded (site CMS, portal, app)? Who provides integration access?",
+                "Which search analytics do you need (popular queries, zero-result queries)?"
+            ]}
+        ]},
+
+        "3-8": {"sections": [
+            {"title": "Target product & use case", "questions": [
+                "Into which product/process should the AI model be integrated (website, CRM workflow, internal tool)?",
+                "Describe the exact use case: input the model receives, output it must produce.",
+                "Which model do you prefer (OpenAI, Anthropic, Google, local/open-source) or should we recommend one?"
+            ]},
+            {"title": "Volume & performance", "questions": [
+                "Expected request volume per day/month and peak load?",
+                "What response latency is acceptable (instant for users, seconds, minutes)?",
+                "Monthly budget limits for model usage (tokens/requests)?"
+            ]},
+            {"title": "Data & privacy", "questions": [
+                "What data will be sent to the model, and may it include personal/company-sensitive information?",
+                "Are there rules prohibiting sending data to external clouds (then self-hosted model)?",
+                "Which language(s) must the model work with?"
+            ]},
+            {"title": "Engineering & control", "questions": [
+                "Which systems must call the model (your backend, automation platform, CRM)? Provide stack details.",
+                "What fallback should work if the model/provider is unavailable?",
+                "How will output quality be monitored (sampling, scorecards, logs)?"
+            ]}
+        ]},
+
+        "3-9": {"sections": [
+            {"title": "Agent workflow", "questions": [
+                "Describe the workflow the agent should perform end-to-end, step by step.",
+                "What starts the agent (new e-mail, schedule, manager request, event in system)?",
+                "What does a successfully completed workflow produce (report sent, order created, task updated)?"
+            ]},
+            {"title": "Tools & access", "questions": [
+                "Which tools/systems may the agent use (e-mail, browser, CRM, databases, APIs)?",
+                "For each tool: which operations are allowed (read, create, update) and which are forbidden?",
+                "Who provides credentials and controls them?"
+            ]},
+            {"title": "Limits & human control", "questions": [
+                "At which points must a human approve before the agent continues (sending, payments, deletions)?",
+                "What must the agent NEVER do (hard limits)?",
+                "How should it behave when unsure (stop and ask, choose the safe default)?"
+            ]},
+            {"title": "Pilot & evaluation", "questions": [
+                "What test scenario set will you use to evaluate the pilot (10-20 cases)?",
+                "Which success criteria apply (accuracy, tasks completed without human fix)?",
+                "What is the rollout plan after a successful pilot (schedule, more workflows)?"
+            ]}
+        ]},
+
+        "3-10": {"sections": [
+            {"title": "Order sources", "questions": [
+                "Through which channels do orders arrive (e-mail, Instagram/WhatsApp, website forms, marketplaces, phone notes)?",
+                "Attach 5-10 real examples of incoming orders in their original form.",
+                "What is the daily order volume, and how does it vary (weekends, seasons)?"
+            ]},
+            {"title": "Structuring rules", "questions": [
+                "Which fields must be extracted/normalized from each order (client, contacts, items, quantities, delivery, payment)?",
+                "What validation rules apply (duplicate check, stock availability, minimum amounts, delivery zones)?",
+                "How should unclear or incomplete orders be handled (queue for manager, request clarification)?"
+            ]},
+            {"title": "Destination & confirmation", "questions": [
+                "Which system should receive structured orders (CRM, 1C, ERP, spreadsheet)? Provide integration details.",
+                "Should clients receive an automatic confirmation (message template, language)?",
+                "Who monitors the processing queue and handles exceptions?"
+            ]},
+            {"title": "SLA & languages", "questions": [
+                "What processing speed do you require (order structured within N minutes)?",
+                "Which languages do orders arrive in?",
+                "How will you measure quality (structuring accuracy, time saved, missed orders = 0)?"
+            ]}
+        ]}
+    }
+}
