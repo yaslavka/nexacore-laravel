@@ -12,25 +12,38 @@ use ZipArchive;
  * Builds the per-service configuration questionnaire (PDF), packs it
  * into a ZIP archive and attaches the archive to the service.
  *
- * The ZIP attached here is exactly what ReceiptService sends as a
- * second attachment of the payment receipt e-mail, so a client who paid
- * for a service immediately receives the form describing what they must
- * answer for the service to be configured.
+ * The archive is named after the PAID SERVICE with a document version,
+ * e.g. "SaaS Services v1.0.zip" - that exact file travels as the second
+ * attachment of the payment receipt e-mail. Version starts at v1.0 and
+ * grows (+0.1) on every regeneration, so a client can tell which
+ * questionnaire revision they received.
+ *
+ * On-disk name keeps the service id prefix for uniqueness
+ * (2-1-saas-services-v1-0.zip); the e-mail attachment uses the pretty
+ * name (zip_name). Manually uploaded archives are never overwritten.
  */
 class QuestionnaireService
 {
     public function __construct(private Catalog $catalog) {}
 
-    /** Relative path of the questionnaire ZIP on the local disk. */
-    public function archivePath(Service $service): string
+    /** Pretty document name, e.g. "SaaS Services v1.0". */
+    public function documentName(Service $service): string
     {
-        return 'service-archives/questionnaire-'.$service->id.'.zip';
+        return $this->prettyTitle($service).' v'.$this->nextVersion($service);
     }
 
     /** Name of the PDF file inside the archive. */
     public function pdfName(Service $service): string
     {
-        return 'questionnaire-'.$service->id.'-'.$this->slug($service).'.pdf';
+        return $this->documentName($service).'.pdf';
+    }
+
+    /** Relative path of the questionnaire ZIP on the local disk. */
+    public function archivePath(Service $service): string
+    {
+        return 'service-archives/'.$service->id.'-'
+            .$this->fileSlug($service->title).'-v'
+            .str_replace('.', '-', $this->nextVersion($service)).'.zip';
     }
 
     /** Render the questionnaire to raw PDF bytes. */
@@ -49,47 +62,80 @@ class QuestionnaireService
             'logoUri' => app(ReceiptService::class)->logoUri(),
             'brand' => (string) config('payments.receipt.brand', 'NexaCore'),
             'support' => $support,
+            'documentName' => $this->documentName($service),
         ])->output();
     }
 
     /**
      * Generate the PDF, pack it into a ZIP and attach the archive to the
-     * service. Archives produced by this generator are overwritten on
-     * re-runs; a manually uploaded archive (any other file name) is
-     * never touched.
+     * service. Archives produced by this generator are replaced (with the
+     * next version); a manually uploaded archive (a file not named by the
+     * generator) is never touched unless --force.
      */
     public function generateFor(Service $service, bool $force = false): void
     {
         $current = (string) $service->zip_path;
+        $isOurs = $current === ''
+            || str_starts_with($current, 'service-archives/'.$service->id.'-')
+            || str_starts_with($current, 'service-archives/questionnaire-'); // legacy naming
 
-        // Protect manual uploads: only overwrite our own generated files.
-        if ($current !== '' && ! str_starts_with($current, 'service-archives/questionnaire-')) {
-            if (! $force) {
-                return;
-            }
+        if (! $isOurs && ! $force) {
+            return;
         }
 
         $disk = Storage::disk('local');
         $path = $this->archivePath($service);
-        $pdfName = $this->pdfName($service);
+        $archivePath = $disk->path($path);
 
-        $disk->delete($path);
+        // Fresh servers may not have the directory yet; ZipArchive would
+        // otherwise fail with "Failure to create temporary file".
+        if (! is_dir(dirname($archivePath))) {
+            mkdir(dirname($archivePath), 0755, true);
+        }
+
+        // Replace the previous revision (old naming scheme included).
+        if ($current !== '' && $current !== $path) {
+            $disk->delete($current);
+        }
 
         $zip = new ZipArchive;
-        $zip->open($disk->path($path), ZipArchive::CREATE | ZipArchive::OVERWRITE);
-        $zip->addFromString($pdfName, $this->buildPdf($service));
+        $zip->open($archivePath, ZipArchive::CREATE | ZipArchive::OVERWRITE);
+        $zip->addFromString($this->pdfName($service), $this->buildPdf($service));
         $zip->close();
 
         $service->forceFill([
             'zip_path' => $path,
-            'zip_name' => basename($path),
+            // "SaaS Services v1.0.zip" - used verbatim as the attachment name.
+            'zip_name' => $this->prettyTitle($service).' v'.$this->nextVersion($service).'.zip',
         ])->save();
     }
 
-    private function slug(Service $service): string
+    /** Client-visible service title (slashes are unsafe in file names). */
+    private function prettyTitle(Service $service): string
     {
-        $slug = trim((string) preg_replace('/[^a-z0-9]+/i', '-', strtolower($service->title)), '-');
+        $title = trim(preg_replace('/\s+/u', ' ', (string) $service->title));
 
-        return $slug !== '' ? $slug : 'service';
+        return preg_replace('/\s*\/\s*/u', ' - ', $title);
+    }
+
+    /**
+     * Next document version: read the current one from the attached
+     * archive name and grow the minor part (v1.0 -> v1.1).
+     */
+    private function nextVersion(Service $service): string
+    {
+        if (preg_match('/v(\d+)\.(\d+)\.zip$/iu', (string) $service->zip_name, $matches)) {
+            return $matches[1].'.'.((int) $matches[2] + 1);
+        }
+
+        return '1.0';
+    }
+
+    /** File-system-safe form of the title (unicode letters kept). */
+    private function fileSlug(string $title): string
+    {
+        $slug = trim((string) preg_replace('/[^\pL\pN]+/u', '-', mb_strtolower($title)), '-');
+
+        return mb_substr($slug, 0, 60);
     }
 }

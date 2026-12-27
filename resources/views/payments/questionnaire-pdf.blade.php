@@ -93,7 +93,7 @@
             Questions? Write to <a href="mailto:{{ $support['email'] }}" style="color:#1a3a6e;">{{ $support['email'] }}</a>
             or call {{ $support['phone'] }}.
             <br>
-            Document: questionnaire-{{ $service->id }} · generated {{ now()->format('d.m.Y') }}
+            Document: {{ $documentName }} · generated {{ now()->format('d.m.Y') }}
         </div>
 
     </div>
